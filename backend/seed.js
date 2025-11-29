@@ -6,7 +6,27 @@
 require('dotenv').config();
 const { v4: uuidv4 } = require('uuid');
 const bcrypt = require('bcryptjs');
-const { dbRun, dbGet } = require('./database/db');
+const sqlite3 = require('sqlite3').verbose();
+const path = require('path');
+
+// Create/connect to database directly
+const dbPath = process.env.DATABASE_PATH || path.join(__dirname, 'database/onebe_news.db');
+const db = new sqlite3.Database(dbPath);
+
+// Promisify db operations
+const dbRun = (sql, params = []) => new Promise((resolve, reject) => {
+    db.run(sql, params, function(err) {
+        if (err) reject(err);
+        else resolve({ lastID: this.lastID, changes: this.changes });
+    });
+});
+
+const dbGet = (sql, params = []) => new Promise((resolve, reject) => {
+    db.get(sql, params, (err, row) => {
+        if (err) reject(err);
+        else resolve(row);
+    });
+});
 
 const sampleArticles = [
     {
@@ -71,7 +91,89 @@ async function seedDatabase() {
     try {
         console.log('🌱 Seeding database with sample data...\n');
 
-        // Insert sample articles
+        // Initialize tables first
+        console.log('Creating database tables...');
+        
+        await dbRun(`PRAGMA journal_mode = WAL;`);
+        console.log('SQLite WAL mode enabled');
+
+        // Create articles table
+        await dbRun(`
+            CREATE TABLE IF NOT EXISTS articles (
+                id TEXT PRIMARY KEY,
+                title TEXT NOT NULL,
+                subtitle TEXT,
+                content TEXT NOT NULL,
+                category TEXT NOT NULL,
+                author TEXT,
+                image_url TEXT,
+                published_date DATETIME DEFAULT CURRENT_TIMESTAMP,
+                updated_date DATETIME DEFAULT CURRENT_TIMESTAMP,
+                views INTEGER DEFAULT 0,
+                featured BOOLEAN DEFAULT 0,
+                status TEXT DEFAULT 'published'
+            )
+        `);
+        console.log('Articles table ready');
+
+        // Create categories table
+        await dbRun(`
+            CREATE TABLE IF NOT EXISTS categories (
+                id TEXT PRIMARY KEY,
+                name TEXT NOT NULL UNIQUE,
+                slug TEXT NOT NULL UNIQUE,
+                description TEXT,
+                created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+            )
+        `);
+        console.log('Categories table ready');
+
+        // Create users table
+        await dbRun(`
+            CREATE TABLE IF NOT EXISTS users (
+                id TEXT PRIMARY KEY,
+                username TEXT NOT NULL UNIQUE,
+                email TEXT NOT NULL UNIQUE,
+                password TEXT NOT NULL,
+                role TEXT DEFAULT 'user',
+                created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+            )
+        `);
+        console.log('Users table ready');
+
+        // Create donations table
+        await dbRun(`
+            CREATE TABLE IF NOT EXISTS donations (
+                id TEXT PRIMARY KEY,
+                stripe_payment_intent_id TEXT UNIQUE,
+                donor_name TEXT,
+                donor_email TEXT NOT NULL,
+                amount INTEGER NOT NULL,
+                currency TEXT DEFAULT 'USD',
+                donation_type TEXT DEFAULT 'once',
+                is_anonymous BOOLEAN DEFAULT 0,
+                status TEXT DEFAULT 'pending',
+                payment_method TEXT,
+                created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+                updated_at DATETIME DEFAULT CURRENT_TIMESTAMP
+            )
+        `);
+        console.log('Donations table ready');
+
+        // Create subscriptions table
+        await dbRun(`
+            CREATE TABLE IF NOT EXISTS subscriptions (
+                id TEXT PRIMARY KEY,
+                subscriber_email TEXT NOT NULL UNIQUE,
+                subscription_date DATETIME DEFAULT CURRENT_TIMESTAMP,
+                is_active BOOLEAN DEFAULT 1,
+                stripe_subscription_id TEXT,
+                plan_type TEXT DEFAULT 'monthly'
+            )
+        `);
+        console.log('Subscriptions table ready');
+
+        console.log('\nInserting sample data...\n');
         for (const article of sampleArticles) {
             const id = uuidv4();
             const sql = `
