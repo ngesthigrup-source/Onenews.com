@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - ONEBE NEWS</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        /* Simplified light theme for admin login (dark mode removed) */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --accent: #ea5455; --accent-hover: #d43f40; }
+        body { font-family: 'Roboto', sans-serif; background: linear-gradient(135deg, #0a2463 0%, #16213e 100%); min-height:100vh; display:flex; align-items:center; justify-content:center; color:#fff; }
+        .login-container { background: #fff; color: #222; border-radius:12px; max-width:420px; width:100%; padding:40px; box-shadow:0 20px 60px rgba(0,0,0,0.3); }
+        .login-header { text-align:center; margin-bottom:28px; }
+        .logo { display:flex; align-items:center; justify-content:center; gap:12px; margin-bottom:20px; }
+        .logo-icon { width:55px; height:55px; border-radius:12px; background:linear-gradient(135deg,#0a2463,#16213e); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; }
+        .logo-main { font-weight:700; font-size:20px; color:#111; }
+        label { display:block; margin-bottom:8px; font-weight:600; color:#333; }
+        .form-group { margin-bottom:18px; }
+        input[type="password"], input[type="text"] { width:100%; padding:12px 14px; border:2px solid #e5e5e5; border-radius:8px; font-size:14px; }
+        .login-btn { width:100%; padding:12px; border-radius:8px; border:none; background:linear-gradient(135deg,#0a2463,#16213e); color:#fff; font-weight:700; cursor:pointer; }
+        .error-message { display:none; background:#fee; color:#c33; padding:12px; border-radius:8px; margin-bottom:12px; }
+        .login-footer { text-align:center; margin-top:18px; font-size:12px; color:#666; }
+        @media (max-width:480px){ .login-container{ margin:20px; padding:24px; } }
+    </style>
+</head>
+</head>
+<body>
+    
+
+    <div class="login-container">
+        <div class="login-header">
+            <div class="logo">
+                <div class="logo-icon">NB</div>
+                <div class="logo-text">
+                    <span class="logo-main">ONEBE</span>
+                    <span class="logo-sub">admin</span>
+                </div>
+            </div>
+            <h1>Admin Login</h1>
+            <p>Enter your admin password to access the dashboard</p>
+        </div>
+
+        <div class="error-message" id="errorMessage">
+            <div class="error-icon">
+                <svg data-feather="alert-circle"></svg>
+            </div>
+            <span id="errorText"></span>
+        </div>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="email">Admin Email</label>
+                <div class="input-wrapper">
+                    <div class="input-icon">
+                        <svg data-feather="mail"></svg>
+                    </div>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        placeholder="admin@example.com" 
+                        autocomplete="username"
+                        required>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <div class="input-wrapper">
+                    <div class="input-icon">
+                        <svg data-feather="lock"></svg>
+                    </div>
+                    <input 
+                        type="password" 
+                        id="password" 
+                        name="password" 
+                        placeholder="Enter password" 
+                        autocomplete="current-password"
+                        required>
+                </div>
+            </div>
+
+            <button type="submit" class="login-btn" id="loginBtn">
+                <span class="normal">
+                    <svg data-feather="arrow-right" style="width: 18px; height: 18px;"></svg>
+                    Login
+                </span>
+                <span class="loading">
+                    <div class="spinner"></div>
+                    Authenticating...
+                </span>
+            </button>
+        </form>
+
+        <div class="login-footer">
+            <p>Secure admin access • ONEBE News © 2025</p>
+        </div>
+    </div>
+
+    <script>
+        // Feather Icons initialization
+        feather.replace();
+
+        
+
+        // Login form elements
+        const loginForm = document.getElementById('loginForm');
+        const passwordInput = document.getElementById('password');
+        const loginBtn = document.getElementById('loginBtn');
+        const errorMessage = document.getElementById('errorMessage');
+        const errorText = document.getElementById('errorText');
+
+        // Check if already logged in
+        document.addEventListener('DOMContentLoaded', () => {
+            feather.replace();
+            const token = localStorage.getItem('adminToken');
+            if (token) {
+                // Verify token still valid by checking with server
+                verifyToken(token);
+            }
+        });
+
+        // Form submission
+        loginForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const email = document.getElementById('email').value.trim();
+            const password = passwordInput.value.trim();
+
+            if (!email || !password) {
+                showError('Please enter email and password');
+                return;
+            }
+
+            await handleLogin(email, password);
+        });
+
+        async function handleLogin(email, password) {
+            loginBtn.classList.add('loading');
+            errorMessage.classList.remove('show');
+
+            try {
+                const response = await fetch('/api/admin/login', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ email, password })
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    // Save token
+                    localStorage.setItem('adminToken', data.token);
+                    // Redirect to admin panel
+                    setTimeout(() => {
+                        window.location.href = '/admin.html';
+                    }, 500);
+                } else {
+                    showError(data.message || 'Login failed');
+                    loginBtn.classList.remove('loading');
+                }
+            } catch (error) {
+                console.error('Login error:', error);
+                showError('Connection error. Please try again.');
+                loginBtn.classList.remove('loading');
+            }
+        }
+
+        async function verifyToken(token) {
+            try {
+                const response = await fetch('/api/admin/verify', {
+                    headers: {
+                        'Authorization': `Bearer ${token}`
+                    }
+                });
+
+                if (response.ok) {
+                    // Token valid, redirect to admin
+                    window.location.href = '/admin.html';
+                } else {
+                    // Token invalid, clear and stay on login
+                    localStorage.removeItem('adminToken');
+                }
+            } catch (error) {
+                console.error('Verification error:', error);
+            }
+        }
+
+        function showError(message) {
+            errorText.textContent = message;
+            errorMessage.classList.add('show');
+        }
+
+        // Focus password field on load
+        window.addEventListener('load', () => {
+            passwordInput.focus();
+        });
+    </script>
+</body>
+</html>

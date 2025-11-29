@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Results - ONEBE News</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-top" style="display: flex; align-items: center; justify-content: space-between; gap: 12px;">
+                <a href="/index.html" class="logo">
+                    <div class="logo-container">
+                        <div class="logo-icon">NB</div>
+                        <div class="logo-text">
+                            <span class="logo-main">ONEBE</span>
+                            <span class="logo-sub">news</span>
+                        </div>
+                    </div>
+                </a>
+                <div class="header-center" style="flex:1; display:flex; align-items:center; gap:12px; position:relative;">
+                    <div class="search-bar" id="searchBar" style="max-width:350px; flex:1;">
+                        <input type="text" placeholder="Search news...">
+                        <div class="search-icon">
+                            <i data-feather="search"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="hamburger-menu" style="position:absolute; right:0; top:50%; transform:translateY(-50%); margin-left:8px;">
+                        <i data-feather="menu"></i>
+                    </div>
+                </div>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/category/world.html">World</a></li>
+                    <li><a href="/category/economy.html">Economy</a></li>
+                    <li><a href="/category/technology.html">Technology</a></li>
+                    <li><a href="/category/sport.html">Sport</a></li>
+                    <li><a href="/category/entertaiment.html">Entertainment</a></li>
+                    <li><a href="/category/culture.html">Culture</a></li>
+                    <li><a href="/category/politics.html">Politics</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="search-results-container">
+        <div class="container">
+            <h1 class="search-title">Search Results</h1>
+            <p class="search-query" id="searchQuery"></p>
+            
+            <div id="searchResults" class="news-grid">
+                <p style="text-align: center; padding: 20px;">Loading search results...</p>
+            </div>
+            
+            <div id="noResults" style="display:none; text-align: center; padding: 40px;">
+                <h2>No results found</h2>
+                <p>Try searching with different keywords</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="/hamburger/about.html">About Us</a></li>
+                    <li><a href="/hamburger/contacts.html">Contact</a></li>
+                    <li><a href="/hamburger/contacts.html">Careers</a></li>
+                    <li><a href="/hamburger/contacts.html">Advertise</a></li>
+                    <li><a href="/hamburger/contacts.html">Privacy Policy</a></li>
+                    <li><a href="/hamburger/contacts.html">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="/category/world.html">World</a></li>
+                    <li><a href="/category/economy.html">Business</a></li>
+                    <li><a href="/category/technology.html">Technology</a></li>
+                    <li><a href="/category/sport.html">Sports</a></li>
+                    <li><a href="/category/entertaiment.html">Entertainment</a></li>
+                    <li><a href="/category/culture.html">Culture</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 ONEBE News. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="./js/api-client.js"></script>
+    <script src="./js/script.js"></script>
+    <script>
+        async function loadSearchResults() {
+            const params = new URLSearchParams(window.location.search);
+            const searchQuery = params.get('q');
+            
+            if (!searchQuery) {
+                document.getElementById('searchResults').style.display = 'none';
+                document.getElementById('noResults').style.display = 'block';
+                return;
+            }
+            
+            document.getElementById('searchQuery').textContent = `Results for: "${searchQuery}"`;
+            
+            try {
+                const response = await window.searchArticles(searchQuery, 20, 0);
+                
+                if (response.success && response.data && response.data.length > 0) {
+                    const resultsHTML = response.data.map(article => `
+                        <div class="news-card">
+                            <img src="${article.image_url || '/image/default.jpg'}" alt="${article.title}">
+                            <div class="news-card-content">
+                                <h3>${article.title}</h3>
+                                <p>${article.subtitle || 'No subtitle available'}</p>
+                                <small>${new Date(article.created_at).toLocaleDateString()}</small>
+                                <a href="/article/article.html?id=${article.id}" class="news-card-link">Read More →</a>
+                            </div>
+                        </div>
+                    `).join('');
+                    
+                    document.getElementById('searchResults').innerHTML = resultsHTML;
+                } else {
+                    document.getElementById('searchResults').style.display = 'none';
+                    document.getElementById('noResults').style.display = 'block';
+                }
+            } catch (error) {
+                console.error('Search error:', error);
+                document.getElementById('searchResults').innerHTML = `<p style="text-align: center; color: red;">Error loading search results</p>`;
+            }
+        }
+        
+        loadSearchResults();
+    </script>
+</body>
+</html>

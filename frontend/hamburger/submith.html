@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit News - ONEBE News</title>
+    
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    
+    <!-- Google Fonts - Roboto -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Panggil CSS Global -->
+    <!-- PERBAIKAN: Menggunakan path relatif -->
+    <link rel="stylesheet" href="../css/style.css">
+    
+    
+    <!-- Panggil CSS Khusus Halaman Submit News -->
+    <!-- PERBAIKAN: Menggunakan path relatif. Nama file 'submith' diasumsikan benar. -->
+    <link rel="stylesheet" href="../css/submith.css">
+</head>
+<body>
+    <!-- Dark Mode Toggle Button --><!-- HEADER (SAMA PERSIS DENGAN HALAMAN LAIN) -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <!-- PERBAIKAN: Path relatif yang konsisten -->
+                <a href="/index.html" class="logo">
+                    <div class="logo-container">
+                        <div class="logo-icon">NB</div>
+                        <div class="logo-text">
+                            <span class="logo-main">ONEBE</span>
+                            <span class="logo-sub">news</span>
+                        </div>
+                    </div>
+                </a>
+                <div class="header-center">
+                    <div class="search-bar" id="searchBar">
+                        <input type="text" placeholder="Search news...">
+                        <div class="search-icon">
+                            <i data-feather="search"></i>
+                        </div>
+                    </div>
+                    <!-- Icon pencarian untuk mobile -->
+                    <div class="mobile-search-icon" id="mobileSearchIcon">
+                        <i data-feather="search"></i>
+                    </div>
+                </div>
+                <div class="hamburger-menu">
+                    <i data-feather="menu"></i>
+                </div>
+            </div>
+            <nav>
+                 <ul class="nav-menu">
+                    <!-- PERBAIKAN: Path relatif yang konsisten -->
+                   <li><a href="/index.html">Home</a></li>
+                   <li><a href="/category/world.html">World</a></li>
+                   <li><a href="/category/economy.html">Economy</a></li>
+                   <li><a href="/category/technology.html">Technology</a></li>
+                   <li><a href="/category/sport.html">Sport</a></li>
+                   <li><a href="/category/entertaiment.html">Entertainment</a></li>
+                   <li><a href="/category/culture.html">Culture</a></li>
+                   <li><a href="/category/politics.html">Politics</a></li>
+               </ul>
+           </nav>
+       </div>
+   </header>
+   
+   <!-- Mobile Navigation -->
+   <div class="mobile-nav">
+       <div class="mobile-nav-header">
+           <!-- PERBAIKAN: Path relatif yang konsisten -->
+           <a href="/index.html" class="logo">
+               <div class="logo-container">
+                   <div class="logo-icon">NB</div>
+                   <div class="logo-text">
+                       <span class="logo-main">ONEBE</span>
+                       <span class="logo-sub">news</span>
+                   </div>
+               </div>
+           </a>
+           <div class="close-menu">
+               <i data-feather="x"></i>
+           </div>
+       </div>
+       
+       <div class="mobile-nav-heading">Menu</div>
+      <ul class="mobile-nav-menu">
+           <li><a href="/category/about.html"><i data-feather="info" style="width: 20px; height: 20px; margin-right: 10px;"></i>About Us</a></li>
+            <li><a href="/hamburger/org.html"><i data-feather="git-branch" style="width: 20px; height: 20px; margin-right: 10px;"></i>Organizational Structure</a></li>
+            <li><a href="/hamburger/donate.html"><i data-feather="heart" style="width: 20px; height: 20px; margin-right: 10px;"></i>Donation</a></li>
+            <li><a href="/hamburger/submith.html"><i data-feather="send" style="width: 20px; height: 20px; margin-right: 10px;"></i>Submit News</a></li>
+            <li><a href="/hamburger/contacts.html"><i data-feather="mail" style="width: 20px; height: 20px; margin-right: 10px;"></i>Contact Us</a></li>
+            <li><a href="/hamburger/login.html"><i data-feather="log-in" style="width: 20px; height: 20px; margin-right: 10px;"></i>Login</a></li>
+            <li><a href="/hamburger/subscribe.html"><i data-feather="star" style="width: 20px; height: 20px; margin-right: 10px;"></i>Subscribe</a></li>
+            
+        </ul>
+
+       <div class="mobile-nav-heading">Categories</div>
+       <ul class="mobile-nav-menu">
+            <!-- PERBAIKAN: Path relatif yang konsisten -->
+           <li><a href="/index.html">Home</a></li>
+           <li><a href="/category/world.html">World</a></li>
+           <li><a href="/category/economy.html">Economy</a></li>
+           <li><a href="/category/technology.html">Technology</a></li>
+           <li><a href="/category/sport.html">Sport</a></li>
+           <li><a href="/category/entertaiment.html">Entertainment</a></li>
+           <li><a href="/category/culture.html">Culture</a></li>
+           <li><a href="/category/politics.html">Politics</a></li>
+       </ul>
+   </div>
+   
+   <div class="overlay"></div>
+
+   <!-- Konten Utama Halaman Kirim Berita -->
+   <main class="submit-news-page">
+       <div class="container">
+           <div class="page-header">
+               <h1 class="page-title">Submit News</h1>
+               <p class="page-subtitle">Help us deliver accurate and beneficial news to public. Send your news information through form below.</p>
+           </div>
+           
+           <div class="submit-news-wrapper">
+               <!-- Panduan Pengiriman (ATAS) -->
+               <aside class="submit-news-section">
+                   <div class="section-header">
+                       <h2 class="section-title">
+                           <i data-feather="info"></i>
+                           Submission Guidelines
+                       </h2>
+                   </div>
+                   <div class="section-content">
+                       <div class="guidelines-group">
+                           <h4><i data-feather="check-circle"></i> What You Can Submit</h4>
+                           <ul>
+                               <li>Original news reports</li>
+                               <li>Verified news tips</li>
+                               <li>Official press releases</li>
+                           </ul>
+                       </div>
+
+                       <div class="guidelines-group">
+                           <h4><i data-feather="x-circle"></i> What to Avoid</h4>
+                           <ul>
+                               <li>Opinions or editorials</li>
+                               <li>Advertisements</li>
+                               <li>Unverified rumors</li>
+                           </ul>
+                       </div>
+
+                       <div class="guidelines-group">
+                           <h4><i data-feather="shield"></i> Our Process</h4>
+                           <ul>
+                               <li>All submissions go through editorial review.</li>
+                               <li>Your identity can be kept confidential upon request.</li>
+                           </ul>
+                       </div>
+                       
+                       <div class="tips-box">
+                           <h4><i data-feather="lightbulb"></i> Pro-Tip</h4>
+                           <p>Include high-quality photos or videos. Detailed and accurate information will speed up the verification process.</p>
+                       </div>
+                       
+                       <div class="contact-info">
+                           <h3>Contact Information</h3>
+                           <div class="contact-info-item">
+                               <i data-feather="mail"></i>
+                               <p>news@onebe.news</p>
+                           </div>
+                           <div class="contact-info-item">
+                               <i data-feather="phone"></i>
+                               <p>+62 21 1234 5678</p>
+                           </div>
+                       </div>
+                   </div>
+               </aside>
+
+               <!-- Formulir Pengajuan Berita (BAWAH) -->
+               <section class="submit-news-section">
+                   <div class="section-header">
+                       <h2 class="section-title">
+                           <i data-feather="send"></i>
+                           News Submission Form
+                       </h2>
+                   </div>
+                   <div class="section-content">
+                       <form class="submit-form" id="submit-news-form">
+                           <div class="form-row">
+                               <div class="form-group">
+                                   <label for="submission-type">Submission Type</label>
+                                   <select id="submission-type" class="form-control" required>
+                                       <option value="">-- Select Type --</option>
+                                       <option value="news">News Report</option>
+                                       <option value="tip">News Tip</option>
+                                       <option value="press-release">Press Release</option>
+                                   </select>
+                               </div>
+                               <div class="form-group">
+                                   <label for="category">Category</label>
+                                   <select id="category" class="form-control" required>
+                                       <option value="">-- Select Category --</option>
+                                       <option value="politics">Politics</option>
+                                       <option value="economy">Economy</option>
+                                       <option value="technology">Technology</option>
+                                       <option value="sports">Sports</option>
+                                       <option value="entertainment">Entertainment</option>
+                                       <option value="culture">Culture</option>
+                                   </select>
+                               </div>
+                           </div>
+                           
+                           <div class="form-group full-width">
+                               <label for="title">News Title</label>
+                               <input type="text" id="title" class="form-control" placeholder="Enter a clear and concise title" required>
+                           </div>
+                           
+                           <div class="form-group full-width">
+                               <label for="content">News Content</label>
+                               <textarea id="content" class="form-control" rows="8" placeholder="Provide all necessary details, including who, what, when, where, why, and how." required></textarea>
+                           </div>
+                           
+                           <div class="form-row">
+                               <div class="form-group">
+                                   <label for="location">Location</label>
+                                   <input type="text" id="location" class="form-control" placeholder="City/Province">
+                               </div>
+                               <div class="form-group">
+                                   <label for="date">Date of Incident</label>
+                                   <input type="date" id="date" class="form-control">
+                               </div>
+                           </div>
+                           
+                           <div class="form-group full-width">
+                               <label for="attachments">Attachments</label>
+                               <div class="file-upload">
+                                   <input type="file" id="attachments" multiple>
+                                   <label for="attachments" class="file-upload-label">
+                                       <i data-feather="upload-cloud"></i>
+                                       <span>Click to upload files or drag and drop here</span>
+                                   </label>
+                               </div>
+                           </div>
+                           
+                           <div class="form-row">
+                               <div class="form-group">
+                                   <label for="name">Full Name</label>
+                                   <input type="text" id="name" class="form-control" placeholder="Your Name" required>
+                               </div>
+                               <div class="form-group">
+                                   <label for="contact">Contact Information</label>
+                                   <input type="text" id="contact" class="form-control" placeholder="Email or phone number" required>
+                               </div>
+                           </div>
+                           
+                           <div class="form-group full-width">
+                               <label>
+                                   <input type="checkbox" name="anonymous" style="margin-right: 8px;">
+                                   I wish to remain anonymous
+                               </label>
+                           </div>
+                           
+                           <button type="submit" class="submit-btn">Submit News</button>
+                       </form>
+                   </div>
+               </section>
+           </div>
+       </div>
+   </main>
+
+   <!-- Footer -->
+   <footer>
+       <div class="container">
+           <div class="footer-content">
+               <div class="footer-section">
+                   <h3>About ONEBE NEWS</h3>
+                   <p>Delivering reliable and timely news coverage from around world since 2010. Our commitment to journalistic excellence ensures you stay informed on stories that matter.</p>
+                   <div class="social-links">
+                       <a href="https://facebook.com/onebenews" class="facebook-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                           <i data-feather="facebook"></i>
+                       </a>
+                       <a href="https://twitter.com/onebenews" class="twitter-link" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
+                           <i data-feather="twitter"></i>
+                       </a>
+                       <a href="https://instagram.com/onebenews" class="instagram-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                           <i data-feather="instagram"></i>
+                       </a>
+                       <a href="https://youtube.com/onebenews" class="youtube-link" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                           <i data-feather="youtube"></i>
+                       </a>
+                   </div>
+               </div>
+               <div class="footer-section">
+                   <h3>Quick Links</h3>
+                   <ul>
+                        <!-- PERBAIKAN: Path relatif yang konsisten -->
+                       <li><a href="/hamburger/about.html">About Us</a></li>
+                       <li><a href="contact.html">Contact</a></li>
+                       <li><a href="careers.html">Careers</a></li>
+                       <li><a href="advertise.html">Advertise</a></li>
+                       <li><a href="privacy.html">Privacy Policy</a></li>
+                       <li><a href="terms.html">Terms of Service</a></li>
+                   </ul>
+               </div>
+               <div class="footer-section">
+                   <h3>Categories</h3>
+                   <ul>
+                        <!-- PERBAIKAN: Path relatif yang konsisten -->
+                       <li><a href="/category/world.html">World</a></li>
+                       <li><a href="/category/economy.html">Business</a></li>
+                       <li><a href="/category/technology.html">Technology</a></li>
+                       <li><a href="/category/sport.html">Sports</a></li>
+                       <li><a href="/category/entertaiment.html">Entertainment</a></li>
+                       <li><a href="/category/culture.html">Culture</a></li>
+                   </ul>
+               </div>
+               <div class="footer-section">
+                   <h3>Subscribe to Our Newsletter</h3>
+                   <p>Get the latest news delivered directly to your inbox</p>
+                   <form style="margin-top: 15px;">
+                       <input type="email" placeholder="Your email address" style="padding: 10px; width: 100%; border: none; margin-bottom: 10px;">
+                       <button type="submit" style="background-color: #ffffff; color: #0a2463; border: none; padding: 10px 15px; cursor: pointer; font-weight: 500;">Subscribe</button>
+                   </form>
+               </div>
+           </div>
+           <div class="footer-bottom">
+               <p>© 2025 ONEBE NEWS. All rights reserved.</p>
+           </div>
+       </div>
+   </footer>
+
+   <!-- Panggil JS Global -->
+   <!-- PERBAIKAN: Menggunakan path relatif -->
+   <script src="../js/script.js"></script>
+   
+   <!-- Panggil JS Khusus Halaman Submit News -->
+   <!-- PERBAIKAN: Menggunakan path relatif. Nama file 'submith' diasumsikan benar. -->
+   <script src="../js/submith.js"></script>
+</body>
+</html>

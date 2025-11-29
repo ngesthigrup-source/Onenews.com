@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NGESTHI UTOMO - Jurnalis | ONEBE NEWS</title>
+    
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <!-- Google Fonts - Roboto -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- CSS Global (untuk header, footer, dll) -->
+    <link rel="stylesheet" href="/css/style.css">
+    
+    <!-- CSS Khusus Halaman Profil -->
+    <link rel="stylesheet" href="/css/detailpor.css">
+</head>
+<body>
+    <!-- Dark Mode Toggle Button --><!-- HEADER (SAMA PERSIS DENGAN HALAMAN UTAMA) -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <a href="/index.html" class="logo">
+                    <div class="logo-container">
+                        <!-- IKON LOGO YANG BENAR -->
+                        <div class="logo-icon">NB</div>
+                        <div class="logo-text">
+                            <span class="logo-main">ONEBE</span>
+                            <span class="logo-sub">news</span>
+                        </div>
+                    </div>
+                </a>
+                <div class="header-center">
+                    <div class="search-bar" id="searchBar">
+                        <input type="text" placeholder="Search news...">
+                        <div class="search-icon">
+                            <i data-feather="search"></i>
+                        </div>
+                    </div>
+                    <!-- Icon pencarian untuk mobile -->
+                    <div class="mobile-search-icon" id="mobileSearchIcon">
+                        <i data-feather="search"></i>
+                    </div>
+                </div>
+                <div class="hamburger-menu">
+                    <i data-feather="menu"></i>
+                </div>
+            </div>
+            <nav>
+                 <ul class="nav-menu">
+                   <li><a href="/index.html">Home</a></li>
+                    <li><a href="/category/world.html">World</a></li>
+                    <li><a href="/category/economy.html">Economy</a></li>
+                    <li><a href="/category/technology.html">Technology</a></li>
+                    <li><a href="/category/sport.html">Sport</a></li>
+                    <li><a href="/category/entertaiment.html">Entertainment</a></li>
+                    <li><a href="/category/culture.html">Culture</a></li>
+                    <li><a href="/category/politics.html">Politics</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+   
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav">
+        <div class="mobile-nav-header">
+            <a href="/index.html" class="logo">
+                <div class="logo-container">
+                    <div class="logo-icon">NB</div>
+                    <div class="logo-text">
+                        <span class="logo-main">ONEBE</span>
+                        <span class="logo-sub">news</span>
+                    </div>
+                </div>
+            </a>
+            <div class="close-menu">
+                <i data-feather="x"></i>
+            </div>
+        </div>
+        
+        <div class="mobile-nav-heading">Menu</div>
+        <ul class="mobile-nav-menu">
+           <li><a href="/category/about.html"><i data-feather="info" style="width: 20px; height: 20px; margin-right: 10px;"></i>About Us</a></li>
+            <li><a href="/hamburger/org.html"><i data-feather="git-branch" style="width: 20px; height: 20px; margin-right: 10px;"></i>Organizational Structure</a></li>
+            <li><a href="/hamburger/donate.html"><i data-feather="heart" style="width: 20px; height: 20px; margin-right: 10px;"></i>Donation</a></li>
+            <li><a href="/hamburger/submith.html"><i data-feather="send" style="width: 20px; height: 20px; margin-right: 10px;"></i>Submit News</a></li>
+            <li><a href="/hamburger/contacts.html"><i data-feather="mail" style="width: 20px; height: 20px; margin-right: 10px;"></i>Contact Us</a></li>
+            <li><a href="/hamburger/login.html"><i data-feather="log-in" style="width: 20px; height: 20px; margin-right: 10px;"></i>Login</a></li>
+            <li><a href="/hamburger/subscribe.html"><i data-feather="star" style="width: 20px; height: 20px; margin-right: 10px;"></i>Subscribe</a></li>
+            
+        </ul>
+
+        <div class="mobile-nav-heading">Categories</div>
+        <ul class="mobile-nav-menu">
+            <li><a href="/index.html">Home</a></li>
+                     <li><a href="/category/world.html">World</a></li>
+                    <li><a href="/category/economy.html">Economy</a></li>
+                    <li><a href="/category/technology.html">Technology</a></li>
+                    <li><a href="/category/sport.html">Sport</a></li>
+                    <li><a href="/category/entertaiment.html">Entertainment</a></li>
+                    <li><a href="/category/culture.html">Culture</a></li>
+                    <li><a href="/category/politics.html">Politics</a></li>
+        </ul>
+    </div>
+    
+    <div class="overlay"></div>
+
+    <!-- Konten Utama Halaman Profil -->
+    <main class="profile-page">
+        <div class="profile-container">
+            <!-- Tombol Close untuk kembali ke halaman sebelumnya -->
+            <button id="close-profile-btn" title="Kembali">
+                <i data-feather="x"></i>
+            </button>
+
+            <!-- Judul "Portfolio" di sisi kiri -->
+            <div class="page-header-title">
+                <h1>Portfolio</h1>
+            </div>
+
+            <!-- Bagian Utama: Foto dan Teks -->
+            <div class="profile-main">
+                <div class="profile-photo">
+                    <img src="https://picsum.photos/seed/ngesthi-utomo-professional-portrait/300/533.jpg" alt="NGESTHI UTOMO">
+                </div>
+                <div class="profile-text">
+                    <h1>NGESTHI UTOMO</h1>
+                    <p class="role"><i data-feather="edit"></i> Editor & Jurnalis Senior</p>
+                    <p>Tomo adalah seorang jurnalis veteran dengan pengalaman lebih dari 15 tahun di bidang politik dan isu sosial. Fokusnya adalah pada jurnalisme data dan investigasi mendalam untuk memberikan suara pada mereka yang tidak terdengar. Dedikasinya pada kebenaran dan etika menjadikannya salah satu tokoh kunci di PortalBerita, selalu berusaha untuk memberikan berita yang tidak hanya akurat, tetapi juga bermakna dan dapat dipertanggungjawabkan.</p>
+                    
+                    <!-- Ikon Media Sosial -->
+                    <div class="social-links-below">
+                        <a href="https://facebook.com" target="_blank" title="Facebook" class="facebook-link">
+                            <i data-feather="facebook"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" title="Twitter" class="twitter-link">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" title="Instagram" class="instagram-link">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" title="LinkedIn" class="linkedin-link">
+                            <i data-feather="linkedin"></i>
+                        </a>
+                        <a href="mailto:ngesthi.u@portalberita.co.id" title="Email" class="email-link">
+                            <i data-feather="mail"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bagian Penghargaan -->
+            <section class="awards-section">
+                <h2 class="section-title">Penghargaan</h2>
+                <div class="awards-grid">
+                    <div class="award-card">
+                        <img src="https://picsum.photos/seed/award1/200/200.jpg" alt="Author Professional">
+                        <h3>Anugerah Jurnalisme Indonesia</h3>
+                        <button class="view-detail-btn">Lihat Detail</button>
+                    </div>
+                    <div class="award-card">
+                        <img src="https://picsum.photos/seed/award2/200/200.jpg" alt="Ballon d'Or">
+                        <h3>HKPCC Awards</h3>
+                        <button class="view-detail-btn">Lihat Detail</button>
+                    </div>
+                    <div class="award-card">
+                        <img src="https://picsum.photos/seed/award3/200/200.jpg" alt="Anugerah Jurnalisme">
+                        <h3>Best Investigative Report</h3>
+                        <button class="view-detail-btn">Lihat Detail</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bagian Skills -->
+            <section class="skills-section">
+                <h2 class="section-title">Keahlian</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <i data-feather="search"></i>
+                        <h3>Investigasi</h3>
+                    </div>
+                    <div class="skill-item">
+                        <i data-feather="edit"></i>
+                        <h3>Penulisan</h3>
+                    </div>
+                    <div class="skill-item">
+                        <i data-feather="bar-chart-2"></i>
+                        <h3>Jurnalisme Data</h3>
+                    </div>
+                    <div class="skill-item">
+                        <i data-feather="video"></i>
+                        <h3>Produksi Video</h3>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bagian Galeri Proyek -->
+            <section class="project-gallery-section">
+                <h2 class="section-title">Galeri Proyek</h2>
+                <div class="project-gallery-grid">
+                    <div class="gallery-item">
+                        <img src="https://picsum.photos/seed/project-investigasi-dana-desa/400/300.jpg" alt="Proyek Investigasi Dana Desa">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://picsum.photos/seed/project-dokumenter-perubahan-iklim/400/300.jpg" alt="Proyek Dokumenter Perubahan Iklim">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://picsum.photos/seed/project-esai-foto-pendidikan/400/300.jpg" alt="Proyek Esai Foto Pendidikan">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://picsum.photos/seed/project-wawancara-eksklusif/400/300.jpg" alt="Proyek Wawancara Eksklusif">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://picsum.photos/seed/project-cover-debat-pemilu/400/300.jpg" alt="Proyek Liputan Debat Pemilu">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://picsum.photos/seed/project-foto-jurnalistik-bencana/400/300.jpg" alt="Proyek Foto Jurnalistik Bencana">
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Bagian Artikel Pilihan -->
+            <section class="portfolio-section">
+                <h2 class="section-title">Artikel Pilihan</h2>
+                <div class="portfolio-grid">
+                    <a href="portfolio-article1.html" class="portfolio-item">
+                        <img src="https://picsum.photos/seed/portfolio1/400/200.jpg" alt="Portfolio Item 1">
+                        <div class="portfolio-content">
+                            <h3>Investigasi: Korupsi Dana Desa</h3>
+                            <p>Laporan investigasi mendalam tentang penyelewengan dana desa di Jawa Timur.</p>
+                        </div>
+                    </a>
+                    <a href="portfolio-article2.html" class="portfolio-item">
+                        <img src="https://picsum.photos/seed/portfolio2/400/200.jpg" alt="Portfolio Item 2">
+                        <div class="portfolio-content">
+                            <h3>Esai Foto: Pendidikan di Perbatasan</h3>
+                            <p>Dokumentasi kondisi sekolah di daerah perbatasan Indonesia-Papua Nugini.</p>
+                        </div>
+                    </a>
+                    <a href="portfolio-article3.html" class="portfolio-item">
+                        <img src="https://picsum.photos/seed/portfolio3/400/200.jpg" alt="Portfolio Item 3">
+                        <div class="portfolio-content">
+                            <h3>Dokumenter: Dampak Perubahan Iklim</h3>
+                            <p>Film pendek tentang bagaimana perubahan iklim mempengaruhi nelayan di pesisir.</p>
+                        </div>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer (SAMA PERSIS DENGAN HALAMAN UTAMA) -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About ONEBE NEWS</h3>
+                    <p>Delivering reliable and timely news coverage from around the world since 2010. Our commitment to journalistic excellence ensures you stay informed on the stories that matter.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/onebenews" class="facebook-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                            <i data-feather="facebook"></i>
+                        </a>
+                        <a href="https://twitter.com/onebenews" class="twitter-link" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="https://instagram.com/onebenews" class="instagram-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="https://youtube.com/onebenews" class="youtube-link" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                            <i data-feather="youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="advertise.html">Advertise</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="world.html">World</a></li>
+                        <li><a href="economy.html">Business</a></li>
+                        <li><a href="technology.html">Technology</a></li>
+                        <li><a href="sports.html">Sports</a></li>
+                        <li><a href="entertainment.html">Entertainment</a></li>
+                        <li><a href="science.html">Science</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Subscribe to Our Newsletter</h3>
+                    <p>Get the latest news delivered directly to your inbox</p>
+                    <form style="margin-top: 15px;">
+                        <input type="email" placeholder="Your email address" style="padding: 10px; width: 100%; border: none; margin-bottom: 10px;">
+                        <button type="submit" style="background-color: #ffffff; color: #0a2463; border: none; padding: 10px 15px; cursor: pointer; font-weight: 500;">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 ONEBE NEWS. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Global (untuk header, footer, dll) -->
+    <script src="/js/script.js"></script>
+    
+    <!-- JS Khusus Halaman Profil -->
+    <script src="/js/detailpor.js" defer></script>
+</body>
+</html>

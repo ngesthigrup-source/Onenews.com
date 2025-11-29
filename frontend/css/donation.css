@@ -1,0 +1,580 @@
+/* --- GAYA KHUSUS HALAMAN DONASI --- */
+/* PERINGATAN: Jangan menambahkan style untuk header atau footer di file ini! */
+/* File ini khusus untuk konten di dalam <main> pada halaman donasi */
+
+.donation-page {
+    padding: 60px 0;
+    min-height: calc(100vh - 200px);
+    background-color: #ffffff;
+}
+
+.donation-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+/* --- Bagian Kiri: Formulir Donasi --- */
+.donation-form-section {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.donation-main-icon {
+    position: relative;
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px auto;
+    text-align: center;
+}
+
+.donation-main-icon .favorite-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    color: #d60404;
+    width: 70px;
+    height: 70px;
+}
+
+.donation-main-icon .add-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    color: #ffffff;
+    width: 24px;
+    height: 24px;
+}
+
+.donation-form-section h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #0a2463;
+    font-family: 'Roboto Slab', serif;
+}
+
+.donation-form-section p {
+    color: #6c757d;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.donation-progress {
+    margin-bottom: 30px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background-color: #e9ecef;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 63.1%;
+    height: 100%;
+    background-color: #28a745;
+    transition: width 0.5s ease-in-out;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.donation-type-options {
+    display: flex;
+    gap: 15px;
+}
+
+.donation-type-options .radio-card {
+    flex: 1;
+    padding: 15px;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.donation-type-options input[type="radio"] {
+    display: none;
+}
+
+.donation-type-options .radio-card:hover {
+    border-color: #0a2463;
+}
+
+.donation-type-options input[type="radio"]:checked + .radio-card {
+    background-color: #f0f4f8;
+    border-color: #0a2463;
+    font-weight: 600;
+    color: #0a2463;
+}
+
+.amount-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.amount-options button {
+    padding: 15px;
+    border: 1px solid #ced4da;
+    background-color: #fff;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.amount-options button:hover, .amount-options button.active {
+    background-color: #0a2463;
+    color: #fff;
+    border-color: #0a2463;
+}
+
+.amount-options input[type="number"] {
+    padding: 15px;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    font-size: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+.btn-donate {
+    width: 100%;
+    padding: 15px;
+    background-color: #0a2463;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-family: 'Roboto', sans-serif;
+}
+
+.btn-donate:hover {
+    background-color: #071846;
+}
+
+/* --- Bagian Kanan: Informasi Pendukung --- */
+.donation-info-section {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.info-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.info-card h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #0a2463;
+    font-family: 'Roboto Slab', serif;
+}
+
+.impact-stats {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.impact-stat-item span {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #0a2463;
+}
+
+.impact-stat-item p {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.recent-donations-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.recent-donations-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.recent-donations-list li:last-child {
+    border-bottom: none;
+}
+
+.donor-name {
+    font-weight: 600;
+}
+
+.donor-amount {
+    color: #28a745;
+    font-weight: 600;
+}
+
+.why-support-list {
+    list-style: none;
+    padding: 0;
+}
+
+.why-support-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.why-support-list svg {
+    color: #0a2463;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+/* Checkbox untuk anonim */
+.form-group-checkbox label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.form-group-checkbox input[type="checkbox"] {
+    width: auto;
+}
+
+/* Payment Modal Styles */
+.payment-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 2000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.payment-modal.active {
+    display: flex;
+    opacity: 1;
+    visibility: visible;
+}
+
+.payment-modal-content {
+    background-color: #ffffff;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 500px;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+    transform: scale(0.9);
+    transition: transform 0.3s ease;
+}
+
+.payment-modal.active .payment-modal-content {
+    transform: scale(1);
+}
+
+.payment-modal-header {
+    background-color: #0a2463;
+    color: white;
+    padding: 20px;
+    border-radius: 15px 15px 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.payment-modal-header h3 {
+    font-family: 'Roboto Slab', serif;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.close-payment-modal {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.payment-modal-body {
+    padding: 30px;
+}
+
+.selected-plan {
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-left: 4px solid #0a2463;
+}
+
+.selected-plan h4 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0a2463;
+    margin-bottom: 5px;
+}
+
+.selected-plan p {
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+    margin: 0;
+}
+
+.payment-methods {
+    margin-bottom: 30px;
+}
+
+.payment-methods h4 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.payment-method {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.payment-method:hover {
+    border-color: #0a2463;
+    background-color: rgba(10, 36, 99, 0.05);
+}
+
+.payment-method.selected {
+    border-color: #0a2463;
+    background-color: rgba(10, 36, 99, 0.1);
+}
+
+.payment-method-icon {
+    width: 50px;
+    height: 35px;
+    margin-right: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+}
+
+.payment-method-icon svg {
+    font-size: 24px;
+    color: #0a2463;
+}
+
+.payment-method-info {
+    flex-grow: 1;
+}
+
+.payment-method-name {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 3px;
+}
+
+.payment-method-desc {
+    font-size: 14px;
+    color: #6c757d;
+}
+
+.payment-method-radio {
+    width: 20px;
+    height: 20px;
+    accent-color: #0a2463;
+}
+
+.card-details {
+    display: none;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+.card-details.active {
+    display: block;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: 'Roboto', sans-serif;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    margin-bottom: 15px;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #0a2463;
+    box-shadow: 0 0 0 3px rgba(10, 36, 99, 0.1);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.payment-modal-footer {
+    padding: 20px 30px;
+    border-top: 1px solid #e9ecef;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cancel-btn {
+    padding: 12px 24px;
+    background-color: #f8f9fa;
+    color: #333;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.cancel-btn:hover {
+    background-color: #e9ecef;
+}
+
+.confirm-payment-btn {
+    padding: 12px 24px;
+    background-color: #0a2463;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.confirm-payment-btn:hover {
+    background-color: #071846;
+}
+
+.security-note {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: rgba(10, 36, 99, 0.05);
+    border-radius: 8px;
+}
+
+.security-note svg {
+    color: #0a2463;
+    margin-right: 10px;
+}
+
+.security-note p {
+    font-size: 14px;
+    color: #6c757d;
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .donation-container {
+        grid-template-columns: 1fr;
+    }
+    .amount-options {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .donation-type-options {
+        flex-direction: column;
+    }
+    .amount-options {
+        grid-template-columns: 1fr;
+    }
+    .impact-stats {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .payment-modal-content {
+        width: 95%;
+        margin: 10px;
+    }
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}

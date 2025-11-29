@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organizational Structure - ONEBE News</title>
+    
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <!-- Google Fonts - Roboto -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- 1. WAJIB: Panggil CSS Global terlebih dahulu -->
+    <link rel="stylesheet" href="../css/style.css">
+    
+    
+    <!-- 2. TAMBAHAN: Panggil CSS khusus untuk halaman ini -->
+    <link rel="stylesheet" href="../css/org.css">
+</head>
+<body>
+    <!-- Dark Mode Toggle Button --><!-- HEADER (SAMA PERSIS DENGAN HALAMAN LAIN) -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <a href="/index.html" class="logo">
+                    <div class="logo-container">
+                        <div class="logo-icon">NB</div>
+                        <div class="logo-text">
+                            <span class="logo-main">ONEBE</span>
+                            <span class="logo-sub">news</span>
+                        </div>
+                    </div>
+                </a>
+                <div class="header-center">
+                    <div class="search-bar" id="searchBar">
+                        <input type="text" placeholder="Search news...">
+                        <div class="search-icon">
+                            <i data-feather="search"></i>
+                        </div>
+                    </div>
+                    <!-- Icon pencarian untuk mobile -->
+                    <div class="mobile-search-icon" id="mobileSearchIcon">
+                        <i data-feather="search"></i>
+                    </div>
+                </div>
+                <div class="hamburger-menu">
+                    <i data-feather="menu"></i>
+                </div>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                   <li><a href="/index.html">Home</a></li>
+                    <li><a href="/category/world.html">World</a></li>
+                    <li><a href="/category/economy.html">Economy</a></li>
+                    <li><a href="/category/technology.html">Technology</a></li>
+                    <li><a href="/category/sport.html">Sport</a></li>
+                    <li><a href="/category/entertaiment.html">Entertainment</a></li>
+                    <li><a href="/category/culture.html">Culture</a></li>
+                    <li><a href="/category/politics.html">Politics</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav">
+        <div class="mobile-nav-header">
+            <a href="/index.html" class="logo">
+                <div class="logo-container">
+                    <div class="logo-icon">NB</div>
+                    <div class="logo-text">
+                        <span class="logo-main">ONEBE</span>
+                        <span class="logo-sub">news</span>
+                    </div>
+                </div>
+            </a>
+            <div class="close-menu">
+                <i data-feather="x"></i>
+            </div>
+        </div>
+        
+        <div class="mobile-nav-heading">Menu</div>
+       <ul class="mobile-nav-menu">
+           <li><a href="/category/about.html"><i data-feather="info" style="width: 20px; height: 20px; margin-right: 10px;"></i>About Us</a></li>
+            <li><a href="/hamburger/org.html"><i data-feather="git-branch" style="width: 20px; height: 20px; margin-right: 10px;"></i>Organizational Structure</a></li>
+            <li><a href="/hamburger/donate.html"><i data-feather="heart" style="width: 20px; height: 20px; margin-right: 10px;"></i>Donation</a></li>
+            <li><a href="/hamburger/submith.html"><i data-feather="send" style="width: 20px; height: 20px; margin-right: 10px;"></i>Submit News</a></li>
+            <li><a href="/hamburger/contacts.html"><i data-feather="mail" style="width: 20px; height: 20px; margin-right: 10px;"></i>Contact Us</a></li>
+            <li><a href="/hamburger/login.html"><i data-feather="log-in" style="width: 20px; height: 20px; margin-right: 10px;"></i>Login</a></li>
+            <li><a href="/hamburger/subscribe.html"><i data-feather="star" style="width: 20px; height: 20px; margin-right: 10px;"></i>Subscribe</a></li>
+            
+        </ul>
+        <div class="mobile-nav-heading">Categories</div>
+        <ul class="mobile-nav-menu">
+            <li><a href="/index.html">Home</a></li>
+                     <li><a href="/category/world.html">World</a></li>
+                    <li><a href="/category/economy.html">Economy</a></li>
+                    <li><a href="/category/technology.html">Technology</a></li>
+                    <li><a href="/category/sport.html">Sport</a></li>
+                    <li><a href="/category/entertaiment.html">Entertainment</a></li>
+                    <li><a href="/category/culture.html">Culture</a></li>
+                    <li><a href="/category/politics.html">Politics</a></li>
+        </ul>
+    </div>
+    
+    <div class="overlay"></div>
+
+    <!-- Main Content -->
+    <main class="container organization-page">
+        <section class="org-intro">
+            <h1 class="section-title">Our Leadership Team</h1>
+            <p>Meet the dedicated individuals who guide our vision and drive our commitment to delivering independent, high-quality journalism. With decades of combined experience in media and journalism, our leadership team ensures ONEBE News remains at the forefront of digital news innovation.</p>
+        </section>
+
+        <!-- CEO Section -->
+        <div class="org-level ceo-section">
+            <h2>Chief Executive Officer</h2>
+            <div class="org-cards-container">
+                <div class="org-card">
+                    <img src="https://i.pravatar.cc/300?img=1" alt="Jonathan Anderson">
+                    <div class="org-info">
+                        <h3>Jonathan Anderson</h3>
+                        <p class="role">Chief Executive Officer</p>
+                        <p>Jonathan is the visionary behind ONEBE News, guiding the company to new heights in digital journalism and innovation. With over 20 years of experience in media leadership, he has transformed ONEBE News into a globally recognized brand for quality journalism.</p>
+                        <div class="org-contact">
+                            <a href="https://www.linkedin.com/in/jonathananderson" target="_blank" class="linkedin-link" aria-label="LinkedIn"><i data-feather="linkedin"></i></a>
+                            <a href="https://twitter.com/jonathananderson" target="_blank" class="twitter-link" aria-label="Twitter"><i data-feather="twitter"></i></a>
+                            <a href="mailto:j.anderson@onebenews.com" class="email-link" aria-label="Email"><i data-feather="mail"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- C-Suite Executives Section -->
+        <div class="org-level">
+            <h2>C-Suite Executives</h2>
+            <div class="org-cards-container">
+                <div class="org-card">
+                    <img src="https://i.pravatar.cc/300?img=47" alt="Sarah Mitchell">
+                    <div class="org-info">
+                        <h3>Sarah Mitchell</h3>
+                        <p class="role">Chief Operating Officer</p>
+                        <p>Sarah oversees our day-to-day operational efficiency, ensuring our newsroom runs smoothly and effectively. Her expertise in digital media operations has been instrumental in expanding our global reach while maintaining journalistic integrity.</p>
+                        <div class="org-contact">
+                            <a href="https://www.linkedin.com/in/sarahmitchell" target="_blank" class="linkedin-link" aria-label="LinkedIn"><i data-feather="linkedin"></i></a>
+                            <a href="https://twitter.com/sarahmitchell" target="_blank" class="twitter-link" aria-label="Twitter"><i data-feather="twitter"></i></a>
+                            <a href="mailto:s.mitchell@onebenews.com" class="email-link" aria-label="Email"><i data-feather="mail"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="org-card">
+                    <img src="https://i.pravatar.cc/300?img=32" alt="Michael Chen">
+                    <div class="org-info">
+                        <h3>Michael Chen</h3>
+                        <p class="role">Chief Financial Officer</p>
+                        <p>Michael manages our financial strategy, ensuring sustainable growth and fiscal responsibility. With a background in both finance and media, he has successfully navigated the complex economics of digital journalism.</p>
+                        <div class="org-contact">
+                            <a href="https://www.linkedin.com/in/michaelchen" target="_blank" class="linkedin-link" aria-label="LinkedIn"><i data-feather="linkedin"></i></a>
+                            <a href="https://twitter.com/michaelchen" target="_blank" class="twitter-link" aria-label="Twitter"><i data-feather="twitter"></i></a>
+                            <a href="mailto:m.chen@onebenews.com" class="email-link" aria-label="Email"><i data-feather="mail"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="org-card">
+                    <img src="https://i.pravatar.cc/300?img=5" alt="Emily Davis">
+                    <div class="org-info">
+                        <h3>Emily Davis</h3>
+                        <p class="role">Chief Technology Officer</p>
+                        <p>Emily leads our technology department, driving innovation in how we deliver news to our readers. Her team has pioneered several groundbreaking technologies that have set new standards in digital news delivery.</p>
+                        <div class="org-contact">
+                            <a href="https://www.linkedin.com/in/emilydavis" target="_blank" class="linkedin-link" aria-label="LinkedIn"><i data-feather="linkedin"></i></a>
+                            <a href="https://twitter.com/emilydavis" target="_blank" class="twitter-link" aria-label="Twitter"><i data-feather="twitter"></i></a>
+                            <a href="mailto:e.davis@onebenews.com" class="email-link" aria-label="Email"><i data-feather="mail"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Editorial Leadership Section -->
+        <div class="org-level">
+            <h2>Editorial Leadership</h2>
+            <div class="org-cards-container">
+                <div class="org-card">
+                    <img src="https://i.pravatar.cc/300?img=12" alt="Robert Johnson">
+                    <div class="org-info">
+                        <h3>Robert Johnson</h3>
+                        <p class="role">Editor-in-Chief</p>
+                        <p>Robert oversees all editorial content and ensures our journalism meets the highest standards of accuracy, fairness, and integrity. With a Pulitzer Prize to his name, he brings unparalleled expertise to our newsroom.</p>
+                        <div class="org-contact">
+                            <a href="https://www.linkedin.com/in/robertjohnson" target="_blank" class="linkedin-link" aria-label="LinkedIn"><i data-feather="linkedin"></i></a>
+                            <a href="https://twitter.com/robertjohnson" target="_blank" class="twitter-link" aria-label="Twitter"><i data-feather="twitter"></i></a>
+                            <a href="mailto:r.johnson@onebenews.com" class="email-link" aria-label="Email"><i data-feather="mail"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="org-card">
+                    <img src="https://i.pravatar.cc/300?img=23" alt="Lisa Thompson">
+                    <div class="org-info">
+                        <h3>Lisa Thompson</h3>
+                        <p class="role">Managing Editor</p>
+                        <p>Lisa coordinates our global network of journalists and ensures timely delivery of breaking news. Her exceptional organizational skills and news judgment have been crucial during major world events.</p>
+                        <div class="org-contact">
+                            <a href="https://www.linkedin.com/in/lisathompson" target="_blank" class="linkedin-link" aria-label="LinkedIn"><i data-feather="linkedin"></i></a>
+                            <a href="https://twitter.com/lisathompson" target="_blank" class="twitter-link" aria-label="Twitter"><i data-feather="twitter"></i></a>
+                            <a href="mailto:l.thompson@onebenews.com" class="email-link" aria-label="Email"><i data-feather="mail"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="org-card">
+                    <img src="https://i.pravatar.cc/300?img=45" alt="David Kim">
+                    <div class="org-info">
+                        <h3>David Kim</h3>
+                        <p class="role">Head of Digital Content</p>
+                        <p>David leads our digital content strategy, ensuring our stories reach audiences across all platforms. His innovative approach to multimedia storytelling has transformed how readers engage with news.</p>
+                        <div class="org-contact">
+                            <a href="https://www.linkedin.com/in/davidkim" target="_blank" class="linkedin-link" aria-label="LinkedIn"><i data-feather="linkedin"></i></a>
+                            <a href="https://twitter.com/davidkim" target="_blank" class="twitter-link" aria-label="Twitter"><i data-feather="twitter"></i></a>
+                            <a href="mailto:d.kim@onebenews.com" class="email-link" aria-label="Email"><i data-feather="mail"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Senior Directors Section -->
+        <div class="org-level">
+            <h2>Senior Directors</h2>
+            <div class="org-cards-container">
+                <div class="org-card">
+                    <img src="https://i.pravatar.cc/300?img=26" alt="Maria Santos">
+                    <div class="org-info">
+                        <h3>Maria Santos</h3>
+                        <p class="role">Director of HR</p>
+                        <p>Maria is dedicated to creating a positive and productive work environment for all our employees. Her focus on diversity and inclusion has helped build a team that reflects the global communities we serve.</p>
+                        <div class="org-contact">
+                            <a href="https://www.linkedin.com/in/mariasantos" target="_blank" class="linkedin-link" aria-label="LinkedIn"><i data-feather="linkedin"></i></a>
+                            <a href="https://twitter.com/mariasantos" target="_blank" class="twitter-link" aria-label="Twitter"><i data-feather="twitter"></i></a>
+                            <a href="mailto:m.santos@onebenews.com" class="email-link" aria-label="Email"><i data-feather="mail"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="org-card">
+                    <img src="https://i.pravatar.cc/300?img=67" alt="Thomas Zhang">
+                    <div class="org-info">
+                        <h3>Thomas Zhang</h3>
+                        <p class="role">Director of R&D</p>
+                        <p>Thomas leads our research and development efforts, exploring new frontiers in digital media. His team is currently working on AI-powered tools that will revolutionize how news is created and consumed.</p>
+                        <div class="org-contact">
+                            <a href="https://www.linkedin.com/in/thomaszhang" target="_blank" class="linkedin-link" aria-label="LinkedIn"><i data-feather="linkedin"></i></a>
+                            <a href="https://twitter.com/thomaszhang" target="_blank" class="twitter-link" aria-label="Twitter"><i data-feather="twitter"></i></a>
+                            <a href="mailto:t.zhang@onebenews.com" class="email-link" aria-label="Email"><i data-feather="mail"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="org-card">
+                    <img src="https://i.pravatar.cc/300?img=33" alt="Jennifer Lee">
+                    <div class="org-info">
+                        <h3>Jennifer Lee</h3>
+                        <p class="role">Director of Marketing</p>
+                        <p>Jennifer develops strategies to expand our audience and strengthen our brand. Her innovative campaigns have significantly increased our readership while maintaining our reputation for quality journalism.</p>
+                        <div class="org-contact">
+                            <a href="https://www.linkedin.com/in/jenniferlee" target="_blank" class="linkedin-link" aria-label="LinkedIn"><i data-feather="linkedin"></i></a>
+                            <a href="https://twitter.com/jenniferlee" target="_blank" class="twitter-link" aria-label="Twitter"><i data-feather="twitter"></i></a>
+                            <a href="mailto:j.lee@onebenews.com" class="email-link" aria-label="Email"><i data-feather="mail"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Company History Timeline -->
+        <div class="org-level">
+            <h2>Our Journey</h2>
+            <div class="org-timeline">
+                <div class="timeline-container left">
+                    <div class="content">
+                        <h3>ONEBE News Founded</h3>
+                        <p class="date">2010</p>
+                        <p>Founded with a mission to provide unbiased, comprehensive news coverage in an era of fragmented media.</p>
+                    </div>
+                </div>
+                <div class="timeline-container right">
+                    <div class="content">
+                        <h3>First Mobile App Launch</h3>
+                        <p class="date">2013</p>
+                        <p>Pioneered the news industry with our first mobile application, reaching millions of new readers.</p>
+                    </div>
+                </div>
+                <div class="timeline-container left">
+                    <div class="content">
+                        <h3>Global Expansion</h3>
+                        <p class="date">2015</p>
+                        <p>Opened bureaus in 15 countries, establishing our presence as a truly global news organization.</p>
+                    </div>
+                </div>
+                <div class="timeline-container right">
+                    <div class="content">
+                        <h3>Award-Winning Journalism</h3>
+                        <p class="date">2018</p>
+                        <p>Received multiple prestigious journalism awards for our investigative reporting on international affairs.</p>
+                    </div>
+                </div>
+                <div class="timeline-container left">
+                    <div class="content">
+                        <h3>Digital Innovation</h3>
+                        <p class="date">2021</p>
+                        <p>Launched our AI-powered news platform, revolutionizing how readers consume and interact with news content.</p>
+                    </div>
+                </div>
+                <div class="timeline-container right">
+                    <div class="content">
+                        <h3>Today</h3>
+                        <p class="date">2023</p>
+                        <p>Serving over 50 million readers monthly with a team of 500+ journalists across 30 countries.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Leadership Values Section -->
+        <div class="org-level">
+            <h2>Our Leadership Values</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <i data-feather="star"></i>
+                    <h4>Excellence</h4>
+                    <p>We are committed to the highest standards of journalism in everything we do, from fact-checking to storytelling.</p>
+                </div>
+                <div class="value-card">
+                    <i data-feather="shield"></i>
+                    <h4>Integrity</h4>
+                    <p>We operate with transparency, honesty, and a strong moral compass, even when it's difficult.</p>
+                </div>
+                <div class="value-card">
+                    <i data-feather="users"></i>
+                    <h4>Collaboration</h4>
+                    <p>We believe in the power of teamwork and diverse perspectives to create comprehensive, nuanced reporting.</p>
+                </div>
+                <div class="value-card">
+                    <i data-feather="lightbulb"></i>
+                    <h4>Innovation</h4>
+                    <p>We constantly seek new and better ways to inform and engage our audience in an ever-changing media landscape.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Join Our Team Section -->
+        <section class="cta-section">
+            <h2>Join Our Leadership Team</h2>
+            <p>Passionate about journalism and want to make a difference? Explore our open positions and help us shape the future of news.</p>
+            <a href="#" class="btn-cta">View Open Positions</a>
+        </section>
+
+        <!-- Newsletter Subscription Section -->
+        <section class="cta-section" style="margin-top: 40px;">
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Get the latest leadership insights and company news delivered directly to your inbox.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- FOOTER (SAMA PERSIS DENGAN HALAMAN LAIN) -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About ONEBE NEWS</h3>
+                    <p>Delivering reliable and timely news coverage from around the world since 2010. Our commitment to journalistic excellence ensures you stay informed on the stories that matter.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/onebenews" class="facebook-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                            <i data-feather="facebook"></i>
+                        </a>
+                        <a href="https://twitter.com/onebenews" class="twitter-link" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="https://instagram.com/onebenews" class="instagram-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="https://youtube.com/onebenews" class="youtube-link" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                            <i data-feather="youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="/hamburger/about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="advertise.html">Advertise</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="world.html">World</a></li>
+                        <li><a href="economy.html">Business</a></li>
+                        <li><a href="technology.html">Technology</a></li>
+                        <li><a href="sports.html">Sports</a></li>
+                        <li><a href="entertainment.html">Entertainment</a></li>
+                        <li><a href="science.html">Science</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Subscribe to Our Newsletter</h3>
+                    <p>Get the latest news delivered directly to your inbox</p>
+                    <form style="margin-top: 15px;">
+                        <input type="email" placeholder="Your email address" style="padding: 10px; width: 100%; border: none; margin-bottom: 10px;">
+                        <button type="submit" style="background-color: #ffffff; color: #0a2463; border: none; padding: 10px 15px; cursor: pointer; font-weight: 500;">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 ONEBE NEWS. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 1. WAJIB: Panggil JS Global (diletakkan di akhir body) -->
+    <script src="../js/script.js"></script>
+    
+    <!-- 2. TAMBAHAN: Panggil JS khusus untuk halaman ini -->
+    <script src="../js/org.js"></script>
+</body>
+</html>

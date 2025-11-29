@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donation - ONEBE News</title>
+    
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    
+   <!-- Google Fonts - Roboto -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- 1. WAJIB: Panggil CSS Global terlebih dahulu -->
+    <link rel="stylesheet" href="../css/style.css">
+    
+    
+    <!-- 2. TAMBAHAN: Panggil CSS khusus untuk halaman ini -->
+    <link rel="stylesheet" href="../css/donation.css">
+</head>
+<body>
+    <!-- Dark Mode Toggle Button --><!-- HEADER (SAMA PERSIS DENGAN HALAMAN LAIN) -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <a href="/index.html" class="logo">
+                    <div class="logo-container">
+                        <div class="logo-icon">NB</div>
+                        <div class="logo-text">
+                            <span class="logo-main">ONEBE</span>
+                            <span class="logo-sub">news</span>
+                        </div>
+                    </div>
+                </a>
+                <div class="header-center">
+                    <div class="search-bar" id="searchBar">
+                        <input type="text" placeholder="Search news...">
+                        <div class="search-icon">
+                            <i data-feather="search"></i>
+                        </div>
+                    </div>
+                    <!-- Icon pencarian untuk mobile -->
+                    <div class="mobile-search-icon" id="mobileSearchIcon">
+                        <i data-feather="search"></i>
+                    </div>
+                </div>
+                <div class="hamburger-menu">
+                    <i data-feather="menu"></i>
+                </div>
+            </div>
+            <nav>
+                 <ul class="nav-menu">
+                   <li><a href="/index.html">Home</a></li>
+                    <li><a href="/category/world.html">World</a></li>
+                    <li><a href="/category/economy.html">Economy</a></li>
+                    <li><a href="/category/technology.html">Technology</a></li>
+                    <li><a href="/category/sport.html">Sport</a></li>
+                    <li><a href="/category/entertaiment.html">Entertainment</a></li>
+                    <li><a href="/category/culture.html">Culture</a></li>
+                    <li><a href="/category/politics.html">Politics</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+   
+    
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav">
+        <div class="mobile-nav-header">
+            <a href="/index.html" class="logo">
+                <div class="logo-container">
+                    <div class="logo-icon">NB</div>
+                    <div class="logo-text">
+                        <span class="logo-main">ONEBE</span>
+                        <span class="logo-sub">news</span>
+                    </div>
+                </div>
+            </a>
+            <div class="close-menu">
+                <i data-feather="x"></i>
+            </div>
+        </div>
+        
+        <ul class="mobile-nav-menu">
+            <li><a href="/hamburger/about.html"><i data-feather="git-branch" style="width: 20px; height: 20px; margin-right: 10px;"></i>Abouth</a></li>
+            <li><a href="/hamburger/about.html"><i data-feather="git-branch" style="width: 20px; height: 20px; margin-right: 10px;"></i>Organizational Structure</a></li>
+            <li><a href="/hamburger/donate.html"><i data-feather="heart" style="width: 20px; height: 20px; margin-right: 10px;"></i>Donation</a></li>
+            <li><a href="/hamburger/submith.html"><i data-feather="send" style="width: 20px; height: 20px; margin-right: 10px;"></i>Submit News</a></li>
+            <li><a href="/hamburger/contacts.html"><i data-feather="mail" style="width: 20px; height: 20px; margin-right: 10px;"></i>Contact Us</a></li>
+            <li><a href="/hamburger/login.html"><i data-feather="log-in" style="width: 20px; height: 20px; margin-right: 10px;"></i>Login</a></li>
+            <li><a href="/hamburger/subscribe.html"><i data-feather="star" style="width: 20px; height: 20px; margin-right: 10px;"></i>Subscribe</a></li>
+            
+        </ul>
+
+        <div class="mobile-nav-heading">Categories</div>
+         <ul class="mobile-nav-menu">
+            <li><a href="/index.html">Home</a></li>
+                     <li><a href="/category/world.html">World</a></li>
+                    <li><a href="/category/economy.html">Economy</a></li>
+                    <li><a href="/category/technology.html">Technology</a></li>
+                    <li><a href="/category/sport.html">Sport</a></li>
+                    <li><a href="/category/entertaiment.html">Entertainment</a></li>
+                    <li><a href="/category/culture.html">Culture</a></li>
+                    <li><a href="/category/politics.html">Politics</a></li>
+        </ul>
+    </div>
+    
+    <div class="overlay"></div>
+
+    <!-- Konten Utama Halaman Donasi -->
+    <main class="donation-page">
+        <div class="container">
+            <div class="donation-container">
+                
+                <!-- Kolom Kiri: Formulir Donasi -->
+                <section class="donation-form-section">
+                    <div class="donation-main-icon">
+                        <i data-feather="heart" class="favorite-icon"></i>
+                        <i data-feather="plus" class="add-icon"></i>
+                    </div>
+
+                    <h1>Support Independent Journalism</h1>
+                    <p>Help us continue to deliver in-depth and independent news that matters to community.</p>
+
+                    <div class="donation-progress">
+                        <div class="progress-info">
+                            <span>Rp 66.3 Million Raised</span>
+                            <span>63.1%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill"></div>
+                        </div>
+                        <p style="text-align: right; font-size: 0.9rem; margin-top: 5px;">Target: Rp 105 Million</p>
+                    </div>
+
+                    <form id="donation-form">
+                        <div class="form-group">
+                            <label>Donation Type</label>
+                            <div class="donation-type-options">
+                                <label>
+                                    <input type="radio" name="donation_type" value="once" checked>
+                                    <div class="radio-card">One Time</div>
+                                </label>
+                                <label>
+                                    <input type="radio" name="donation_type" value="monthly">
+                                    <div class="radio-card">Monthly</div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Select Amount (Rp)</label>
+                            <div class="amount-options">
+                                <button type="button" class="amount-btn">50,000</button>
+                                <button type="button" class="amount-btn active">100,000</button>
+                                <button type="button" class="amount-btn">200,000</button>
+                                <button type="button" class="amount-btn">500,000</button>
+                                <button type="button" class="amount-btn">1,000,000</button>
+                                <input type="number" id="custom-amount" placeholder="Other" min="10000">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Personal Information</label>
+                            <input type="text" id="full-name" placeholder="Full Name" required>
+                            <input type="email" id="email" placeholder="Email Address" style="margin-top: 10px;" required>
+                            
+                            <!-- Opsi Anonim -->
+                            <div class="form-group-checkbox" style="margin-top: 15px;">
+                                <label for="donate-anonymously">
+                                    <input type="checkbox" id="donate-anonymously">
+                                    Donate Anonymously
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-donate">Donate Now</button>
+                    </form>
+                </section>
+
+                <!-- Kolom Kanan: Informasi Pendukung -->
+                <aside class="donation-info-section">
+                    <div class="info-card">
+                        <h3>Your Impact</h3>
+                        <div class="impact-stats">
+                            <div class="impact-stat-item">
+                                <span>1,250+</span>
+                                <p>Articles Published</p>
+                            </div>
+                            <div class="impact-stat-item">
+                                <span>45</span>
+                                <p>In-depth Investigations</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>Recent Donations</h3>
+                        <ul class="recent-donations-list">
+                            <li>
+                                <span class="donor-name">Anonymous</span>
+                                <span class="donor-amount">Rp 1,000,000</span>
+                            </li>
+                            <li>
+                                <span class="donor-name">Budi Santoso</span>
+                                <span class="donor-amount">Rp 500,000</span>
+                            </li>
+                            <li>
+                                <span class="donor-name">Anonymous</span>
+                                <span class="donor-amount">Rp 200,000</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>Why Support Us?</h3>
+                        <ul class="why-support-list">
+                            <li>
+                                <i data-feather="check-circle"></i>
+                                <span>100% Independent, free from corporate influence.</span>
+                            </li>
+                            <li>
+                                <i data-feather="check-circle"></i>
+                                <span>Focused on important investigative journalism.</span>
+                            </li>
+                            <li>
+                                <i data-feather="check-circle"></i>
+                                <span>Your support directly funds our reporters.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- Payment Modal -->
+    <div class="payment-modal" id="paymentModal">
+        <div class="payment-modal-content">
+            <div class="payment-modal-header">
+                <h3>Complete Your Donation</h3>
+                <button class="close-payment-modal" id="closePaymentModal">
+                    <i data-feather="x"></i>
+                </button>
+            </div>
+            <div class="payment-modal-body">
+                <div class="selected-plan">
+                    <h4>Donation Details</h4>
+                    <p id="donationDetails">One Time - Rp 100,000</p>
+                </div>
+                
+                <div class="payment-methods">
+                    <h4>Choose Payment Method</h4>
+                    
+                    <!-- Credit/Debit Card -->
+                    <div class="payment-method" data-method="card">
+                        <div class="payment-method-icon">
+                            <i data-feather="credit-card"></i>
+                        </div>
+                        <div class="payment-method-info">
+                            <div class="payment-method-name">Credit/Debit Card</div>
+                            <div class="payment-method-desc">Visa, Mastercard, American Express</div>
+                        </div>
+                        <input type="radio" name="payment-method" class="payment-method-radio" value="card">
+                    </div>
+                    
+                    <!-- Card Details Form -->
+                    <div class="card-details" id="cardDetails">
+                        <input type="text" id="cardNumber" class="form-control" placeholder="1234 5678 9012 3456" maxlength="19">
+                        <div class="form-row">
+                            <input type="text" id="expiryDate" class="form-control" placeholder="MM/YY" maxlength="5">
+                            <input type="text" id="cvv" class="form-control" placeholder="CVV" maxlength="4">
+                        </div>
+                        <input type="text" id="cardName" class="form-control" placeholder="Cardholder Name">
+                    </div>
+                    
+                    <!-- PayPal -->
+                    <div class="payment-method" data-method="paypal">
+                        <div class="payment-method-icon">
+                            <i data-feather="dollar-sign"></i>
+                        </div>
+                        <div class="payment-method-info">
+                            <div class="payment-method-name">PayPal</div>
+                            <div class="payment-method-desc">Fast and secure payment</div>
+                        </div>
+                        <input type="radio" name="payment-method" class="payment-method-radio" value="paypal">
+                    </div>
+                    
+                    <!-- Apple Pay -->
+                    <div class="payment-method" data-method="applepay">
+                        <div class="payment-method-icon">
+                            <i data-feather="smartphone"></i>
+                        </div>
+                        <div class="payment-method-info">
+                            <div class="payment-method-name">Apple Pay</div>
+                            <div class="payment-method-desc">Pay with Apple devices</div>
+                        </div>
+                        <input type="radio" name="payment-method" class="payment-method-radio" value="applepay">
+                    </div>
+                    
+                    <!-- Google Pay -->
+                    <div class="payment-method" data-method="googlepay">
+                        <div class="payment-method-icon">
+                            <i data-feather="chrome"></i>
+                        </div>
+                        <div class="payment-method-info">
+                            <div class="payment-method-name">Google Pay</div>
+                            <div class="payment-method-desc">Quick and easy payment</div>
+                        </div>
+                        <input type="radio" name="payment-method" class="payment-method-radio" value="googlepay">
+                    </div>
+                    
+                    <!-- Bank Transfer -->
+                    <div class="payment-method" data-method="bank">
+                        <div class="payment-method-icon">
+                            <i data-feather="briefcase"></i>
+                        </div>
+                        <div class="payment-method-info">
+                            <div class="payment-method-name">Bank Transfer</div>
+                            <div class="payment-method-desc">Direct bank transfer</div>
+                        </div>
+                        <input type="radio" name="payment-method" class="payment-method-radio" value="bank">
+                    </div>
+                </div>
+                
+                <div class="security-note">
+                    <i data-feather="shield"></i>
+                    <p>Your payment information is secure and encrypted. We comply with PCI DSS standards to ensure your data is protected.</p>
+                </div>
+            </div>
+            <div class="payment-modal-footer">
+                <button class="cancel-btn" id="cancelPayment">Cancel</button>
+                <button class="confirm-payment-btn" id="confirmPayment">Complete Donation</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER (SAMA PERSIS DENGAN HALAMAN LAIN) -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About ONEBE NEWS</h3>
+                    <p>Delivering reliable and timely news coverage from around world since 2010. Our commitment to journalistic excellence ensures you stay informed on stories that matter.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/onebenews" class="facebook-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                            <i data-feather="facebook"></i>
+                        </a>
+                        <a href="https://twitter.com/onebenews" class="twitter-link" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="https://instagram.com/onebenews" class="instagram-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="https://youtube.com/onebenews" class="youtube-link" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                            <i data-feather="youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="/hamburger/about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="advertise.html">Advertise</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="world.html">World</a></li>
+                        <li><a href="economy.html">Business</a></li>
+                        <li><a href="technology.html">Technology</a></li>
+                        <li><a href="sports.html">Sports</a></li>
+                        <li><a href="entertainment.html">Entertainment</a></li>
+                        <li><a href="science.html">Science</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Subscribe to Our Newsletter</h3>
+                    <p>Get the latest news delivered directly to your inbox</p>
+                    <form style="margin-top: 15px;">
+                        <input type="email" placeholder="Your email address" style="padding: 10px; width: 100%; border: none; margin-bottom: 10px;">
+                        <button type="submit" style="background-color: #ffffff; color: #0a2463; border: none; padding: 10px 15px; cursor: pointer; font-weight: 500;">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 ONEBE NEWS. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 1. STRIPE LIBRARY: Required untuk Stripe Elements & Payment Intents -->
+    <script src="https://js.stripe.com/v3/"></script>
+    
+    <!-- 2. JS Global (diletakkan di akhir body) -->
+    <script src="../js/script.js"></script>
+    
+    <!-- 3. STRIPE INTEGRATION: JS untuk Donation dengan Stripe Payment -->
+    <script src="../js/donation-stripe.js"></script>
+</body>
+</html>

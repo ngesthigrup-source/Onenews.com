@@ -1,0 +1,583 @@
+/* ==========================================================================
+   Gaya Khusus Halaman Subscribe
+   ========================================================================== */
+
+/* --- GAYA KHUSUS HALAMAN BERLANGGANAN --- */
+.subscribe-page {
+    padding: 80px 0;
+    background: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 60px;
+    position: relative;
+    z-index: 1;
+}
+
+.page-title {
+    font-family: 'Roboto Slab', serif;
+    font-size: 42px;
+    font-weight: 700;
+    color: #0a2463;
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+}
+
+.page-title::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background-color: #0a2463;
+    border-radius: 2px;
+}
+
+.page-subtitle {
+    font-size: 18px;
+    color: #6c757d;
+    max-width: 600px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+.subscribe-main-icon {
+    width: 80px;
+    height: 80px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    position: relative;
+    z-index: 1;
+}
+
+.pricing-tiers {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 60px;
+    position: relative;
+    z-index: 1;
+}
+
+.tier-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.tier-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.tier-card.featured {
+    border: 2px solid #0a2463;
+    transform: scale(1.05);
+}
+
+.tier-card.featured:hover {
+    transform: scale(1.05) translateY(-10px);
+}
+
+.tier-header {
+    background-color: #0a2463;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.tier-card.featured .tier-header {
+    background: linear-gradient(135deg, #0a2463, #1e49a6);
+}
+
+.tier-name {
+    font-family: 'Roboto Slab', serif;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.tier-price {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.tier-price span {
+    font-size: 16px;
+    font-weight: 400;
+    opacity: 0.8;
+}
+
+.tier-content {
+    padding: 30px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.tier-description {
+    font-size: 16px;
+    color: #6c757d;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.tier-features {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+    flex-grow: 1;
+}
+
+.tier-features li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    font-size: 15px;
+    color: #333;
+}
+
+.tier-features li svg {
+    color: #0a2463;
+    margin-right: 10px;
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.tier-button {
+    background-color: #f8f9fa;
+    color: #0a2463;
+    border: 1px solid #e0e0e0;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+    width: 100%;
+    text-align: center;
+    text-decoration: none;
+    display: block;
+}
+
+.tier-card.featured .tier-button {
+    background-color: #0a2463;
+    color: white;
+    border-color: #0a2463;
+}
+
+.tier-button:hover {
+    background-color: #e9ecef;
+    color: #0a2463;
+}
+
+.tier-card.featured .tier-button:hover {
+    background-color: #071846;
+    color: white;
+}
+
+/* FAQ Section */
+.faq-section {
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-header {
+    background-color: #0a2463;
+    color: white;
+    padding: 20px 30px;
+    text-align: center;
+}
+
+.faq-header h2 {
+    font-family: 'Roboto Slab', serif;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.faq-header h2 svg {
+    margin-right: 10px;
+    font-size: 28px;
+}
+
+.faq-content {
+    padding: 30px;
+}
+
+.faq-item {
+    border-bottom: 1px solid #e9ecef;
+    padding: 20px 0;
+}
+
+.faq-item:last-child {
+    border-bottom: none;
+}
+
+.faq-question {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0a2463;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: color 0.3s;
+}
+
+.faq-question:hover {
+    color: #071846;
+}
+
+.faq-question svg {
+    transition: transform 0.3s;
+}
+
+.faq-answer {
+    font-size: 16px;
+    color: #6c757d;
+    margin-top: 15px;
+    display: none;
+    line-height: 1.6;
+}
+
+.faq-item.active .faq-answer {
+    display: block;
+}
+
+.faq-item.active .faq-question svg {
+    transform: rotate(180deg);
+}
+
+/* Payment Modal Styles */
+.payment-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 2000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.payment-modal.active {
+    display: flex;
+    opacity: 1;
+    visibility: visible;
+}
+
+.payment-modal-content {
+    background-color: #ffffff;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 500px;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+    transform: scale(0.9);
+    transition: transform 0.3s ease;
+}
+
+.payment-modal.active .payment-modal-content {
+    transform: scale(1);
+}
+
+.payment-modal-header {
+    background-color: #0a2463;
+    color: white;
+    padding: 20px;
+    border-radius: 15px 15px 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.payment-modal-header h3 {
+    font-family: 'Roboto Slab', serif;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.close-payment-modal {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.payment-modal-body {
+    padding: 30px;
+}
+
+.selected-plan {
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-left: 4px solid #0a2463;
+}
+
+.selected-plan h4 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0a2463;
+    margin-bottom: 5px;
+}
+
+.selected-plan p {
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+    margin: 0;
+}
+
+.payment-methods {
+    margin-bottom: 30px;
+}
+
+.payment-methods h4 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.payment-method {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.payment-method:hover {
+    border-color: #0a2463;
+    background-color: rgba(10, 36, 99, 0.05);
+}
+
+.payment-method.selected {
+    border-color: #0a2463;
+    background-color: rgba(10, 36, 99, 0.1);
+}
+
+.payment-method-icon {
+    width: 50px;
+    height: 35px;
+    margin-right: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+}
+
+.payment-method-icon svg {
+    font-size: 24px;
+    color: #0a2463;
+}
+
+.payment-method-info {
+    flex-grow: 1;
+}
+
+.payment-method-name {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 3px;
+}
+
+.payment-method-desc {
+    font-size: 14px;
+    color: #6c757d;
+}
+
+.payment-method-radio {
+    width: 20px;
+    height: 20px;
+    accent-color: #0a2463;
+}
+
+.card-details {
+    display: none;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+.card-details.active {
+    display: block;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #333;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: 'Roboto', sans-serif;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #0a2463;
+    box-shadow: 0 0 0 3px rgba(10, 36, 99, 0.1);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.payment-modal-footer {
+    padding: 20px 30px;
+    border-top: 1px solid #e9ecef;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cancel-btn {
+    padding: 12px 24px;
+    background-color: #f8f9fa;
+    color: #333;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.cancel-btn:hover {
+    background-color: #e9ecef;
+}
+
+.confirm-payment-btn {
+    padding: 12px 24px;
+    background-color: #0a2463;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.confirm-payment-btn:hover {
+    background-color: #071846;
+}
+
+.security-note {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: rgba(10, 36, 99, 0.05);
+    border-radius: 8px;
+}
+
+.security-note svg {
+    color: #0a2463;
+    margin-right: 10px;
+}
+
+.security-note p {
+    font-size: 14px;
+    color: #6c757d;
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .pricing-tiers {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .tier-card.featured {
+        transform: scale(1);
+    }
+}
+
+@media (max-width: 768px) {
+    .page-title {
+        font-size: 32px;
+    }
+
+    .tier-header {
+        padding: 15px;
+    }
+
+    .tier-content {
+        padding: 20px;
+    }
+
+    .faq-header {
+        padding: 15px 20px;
+    }
+
+    .faq-content {
+        padding: 20px;
+    }
+
+    .payment-modal-content {
+        width: 95%;
+        margin: 10px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}

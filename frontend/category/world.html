@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video News - ONEBE News</title>
+    
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    
+    <!-- Google Fonts - Roboto -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Panggil CSS Global -->
+    <link rel="stylesheet" href="../css/style.css">
+    
+    <!-- Panggil CSS Khusus Halaman Video -->
+    <link rel="stylesheet" href="../css/world.css">
+</head>
+<body>
+    <!-- Dark Mode Toggle Button --><!-- 
+      PERHATIAN: Header, Footer, dan Modal Donasi seharusnya disalin dari index.html
+      agar tetap sama di semua halaman. Untuk kemudahan, saya sertakan di sini.
+    -->
+    <!-- Header Utama -->
+     <header>
+        <div class="container">
+            <div class="header-top" style="display: flex; align-items: center; justify-content: space-between; gap: 12px;">
+                <a href="/index.html" class="logo">
+                    <div class="logo-container">
+                        <div class="logo-icon">NB</div>
+                        <div class="logo-text">
+                            <span class="logo-main">ONEBE</span>
+                            <span class="logo-sub">news</span>
+                        </div>
+                    </div>
+                </a>
+                <div class="header-center" style="flex:1; display:flex; align-items:center; gap:12px; position:relative;">
+                    <div class="search-bar" id="searchBar" style="max-width:350px; flex:1;">
+                        <input type="text" placeholder="Search news...">
+                        <div class="search-icon">
+                            <i data-feather="search"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="hamburger-menu" style="position:absolute; right:0; top:50%; transform:translateY(-50%); margin-left:8px;">
+                        <i data-feather="menu"></i>
+                    </div>
+                </div>
+            </div>
+             <ul class="nav-menu">
+                   <li><a href="/index.html">Home</a></li>
+                    <li><a href="/category/world.html">World</a></li>
+                    <li><a href="/category/economy.html">Economy</a></li>
+                    <li><a href="/category/technology.html">Technology</a></li>
+                    <li><a href="/category/sport.html">Sport</a></li>
+                    <li><a href="/category/entertaiment.html">Entertainment</a></li>
+                    <li><a href="/category/culture.html">Culture</a></li>
+                    <li><a href="/category/politics.html">Politics</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav">
+        <div class="mobile-nav-header">
+            <a href="/index.html" class="logo">
+                <div class="logo-container">
+                    <div class="logo-icon">
+                        <i data-feather="file-text"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">ONEBE</span>
+                        <span class="logo-sub">news</span>
+                    </div>
+                </div>
+            </a>
+            <div class="close-menu">
+                <i data-feather="x"></i>
+            </div>
+        </div>
+        
+        <div class="mobile-nav-heading">Menu</div>
+        <ul class="mobile-nav-menu">
+           <li><a href="/category/about.html"><i data-feather="info" style="width: 20px; height: 20px; margin-right: 10px;"></i>About Us</a></li>
+            <li><a href="/hamburger/org.html"><i data-feather="git-branch" style="width: 20px; height: 20px; margin-right: 10px;"></i>Organizational Structure</a></li>
+            <li><a href="/hamburger/donate.html"><i data-feather="heart" style="width: 20px; height: 20px; margin-right: 10px;"></i>Donation</a></li>
+            <li><a href="/hamburger/submith.html"><i data-feather="send" style="width: 20px; height: 20px; margin-right: 10px;"></i>Submit News</a></li>
+            <li><a href="/hamburger/contacts.html"><i data-feather="mail" style="width: 20px; height: 20px; margin-right: 10px;"></i>Contact Us</a></li>
+            <li><a href="/hamburger/login.html"><i data-feather="log-in" style="width: 20px; height: 20px; margin-right: 10px;"></i>Login</a></li>
+            <li><a href="/hamburger/subscribe.html"><i data-feather="star" style="width: 20px; height: 20px; margin-right: 10px;"></i>Subscribe</a></li>
+            
+        </ul>
+        <div class="mobile-nav-heading">Categories</div>
+            <ul class="mobile-nav-menu">
+            <li><a href="/index.html">Home</a></li>
+                     <li><a href="/category/world.html">World</a></li>
+                    <li><a href="/category/economy.html">Economy</a></li>
+                    <li><a href="/category/technology.html">Technology</a></li>
+                    <li><a href="/category/sport.html">Sport</a></li>
+                    <li><a href="/category/entertaiment.html">Entertainment</a></li>
+                    <li><a href="/category/culture.html">Culture</a></li>
+                    <li><a href="/category/politics.html">Politics</a></li>
+        </ul>
+    </div>
+    
+    <div class="overlay"></div>
+
+    <!-- Header Kategori (Konten Khusus Halaman Ini) -->
+    <section class="category-header">
+        <div class="container">
+            <div class="category-header-content">
+                <i data-feather="video"></i>
+                <div>
+                    <h1>Video News</h1>
+                    <p>Watch exclusive coverage, in-depth documentaries, and recordings of important events directly from the ONEBE News video team.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Konten Utama Halaman Video -->
+    <main class="container">
+        <div class="video-grid">
+            <!-- Video 1 -->
+            <article class="video-card">
+                <div class="video-player">
+                    <video controls poster="https://picsum.photos/seed/video-thumbnail-documentary/640/360.jpg">
+                        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="video-card-content">
+                    <span class="video-card-category">Documentary</span>
+                    <h2>Behind the Scenes of Indonesia's Latest Film Production</h2>
+                    <p class="video-card-excerpt">Follow the creative team's journey in realizing a cinematographic masterpiece, from pre-production to theatrical release.</p>
+                    <div class="video-card-meta">
+                        <span class="video-card-author"><i data-feather="user"></i> ONEBE News Video Team</span>
+                        <span class="video-card-date"><i data-feather="calendar"></i> June 14, 2023</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Video 2 -->
+            <article class="video-card">
+                <div class="video-player">
+                    <video controls poster="https://picsum.photos/seed/video-thumbnail-interview/640/360.jpg">
+                        <source src="https://sample-videos.com/video321/mp4/720/big_buck_bunny_720p_1mb.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="video-card-content">
+                    <span class="video-card-category">Exclusive Interview</span>
+                    <h2>Casual Conversation with the Minister of Technology about Digitalization</h2>
+                    <p class="video-card-excerpt">The Minister shares the government's vision and strategy in promoting digital transformation across various sectors.</p>
+                    <div class="video-card-meta">
+                        <span class="video-card-author"><i data-feather="user"></i> Sarah Lestari</span>
+                        <span class="video-card-date"><i data-feather="calendar"></i> June 13, 2023</span>
+                    </div>
+                </div>
+            </article>
+            
+            <!-- Tambahkan video lainnya di sini -->
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About ONEBE NEWS</h3>
+                    <p>Delivering reliable and timely news coverage from around the world since 2010. Our commitment to journalistic excellence ensures you stay informed on the stories that matter.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/onebenews" class="facebook-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                            <i data-feather="facebook"></i>
+                        </a>
+                        <a href="https://twitter.com/onebenews" class="twitter-link" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="https://instagram.com/onebenews" class="instagram-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="https://youtube.com/onebenews" class="youtube-link" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                            <i data-feather="youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="advertise.html">Advertise</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="/category/world.html">World</a></li>
+                        <li><a href="/category/economy.html">Business</a></li>
+                        <li><a href="/category/technology.html">Technology</a></li>
+                        <li><a href="sports.html">Sports</a></li>
+                        <li><a href="entertainment.html">Entertainment</a></li>
+                        <li><a href="science.html">Science</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Subscribe to Our Newsletter</h3>
+                    <p>Get the latest news delivered directly to your inbox</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <input type="email" id="newsletter-email" placeholder="Your email address">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 ONEBE NEWS. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notification Element -->
+    <div id="notification" class="notification"></div>
+
+    <!-- Panggil JS Global -->
+    <script src="../js/script.js"></script>
+    
+    <!-- Panggil JS Khusus Halaman Video -->
+    <script src="../js/world.js"></script>
+</body>
+</html>

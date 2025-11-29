@@ -1,0 +1,468 @@
+/* Dark mode removed
+   This file is intentionally empty to disable dark-mode styling across the site.
+   If you need to restore dark mode later, replace this file with your styles. */
+
+:root {
+    --bg-light: #ffffff;
+    --bg-dark: #1a1a2e;
+    --bg-dark-secondary: #16213e;
+    --text-light: #333333;
+    --text-dark: #e4e4e7;
+    --text-muted-light: #666666;
+    --text-muted-dark: #a1a1a8;
+    --border-light: #e5e5e5;
+    --border-dark: #404249;
+    --header-light: #0a2463;
+    --header-dark: #0f3460;
+    --card-light: #f9f9f9;
+    --card-dark: #252c42;
+}
+
+html.dark-mode {
+    color-scheme: dark;
+}
+
+/*
+  Global inversion rules: make white -> dark and dark -> light for UI elements.
+  Exclude media elements (img, video, canvas, svg) from background overrides.
+*/
+html.dark-mode :where(body, header, nav, main, section, article, aside, footer, .container, .hero, .featured-section, .news-grid, .news-card, .article-card, .card, .grid-item, .category-item, .search-bar, .logo-container, .logo-icon, .login-card, .modal, .sidebar, .trust-badge) {
+    background-color: var(--bg-dark) !important;
+    color: var(--text-dark) !important;
+    border-color: var(--border-dark) !important;
+}
+
+/* Header dark mode - full background */
+html.dark-mode header {
+    background-color: var(--header-dark) !important;
+    background: linear-gradient(135deg, var(--header-dark), #0a2463) !important;
+}
+
+html.dark-mode .header-top {
+    background-color: transparent !important;
+}
+
+html.dark-mode .container {
+    background-color: transparent !important;
+}
+
+html.dark-mode .logo,
+html.dark-mode .logo-main,
+html.dark-mode .logo-sub {
+    color: #ffffff !important;
+    background-color: transparent !important;
+}
+
+html.dark-mode .logo-icon {
+    background-color: rgba(255, 255, 255, 0.15) !important;
+    color: var(--header-dark) !important;
+}
+
+html.dark-mode .search-bar {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+html.dark-mode .search-bar input {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    color: #ffffff !important;
+    border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+html.dark-mode .search-bar input::placeholder {
+    color: #ccc !important;
+}
+
+html.dark-mode .search-icon i,
+html.dark-mode .mobile-search-icon i {
+    color: #ffffff !important;
+}
+
+html.dark-mode .hamburger-menu i {
+    color: #ffffff !important;
+}
+
+html.dark-mode nav {
+    background-color: var(--header-dark) !important;
+    border-top-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Avoid changing images, svgs themselves, videos */
+html.dark-mode img,
+html.dark-mode video,
+html.dark-mode canvas,
+html.dark-mode svg {
+    background-color: transparent !important;
+}
+
+/* Links, headings, paragraphs */
+html.dark-mode a,
+html.dark-mode h1,
+html.dark-mode h2,
+html.dark-mode h3,
+html.dark-mode h4,
+html.dark-mode h5,
+html.dark-mode h6,
+html.dark-mode p,
+html.dark-mode li,
+html.dark-mode span,
+html.dark-mode label {
+    color: var(--text-dark) !important;
+}
+
+/* Make legend/header bars dark */
+html.dark-mode header,
+html.dark-mode .sidebar,
+html.dark-mode .mobile-nav {
+    background-color: var(--header-dark) !important;
+    color: var(--text-dark) !important;
+}
+
+/* Inputs/buttons */
+html.dark-mode input,
+html.dark-mode textarea,
+html.dark-mode select,
+html.dark-mode button {
+    background-color: #23263a !important;
+    color: var(--text-dark) !important;
+    border-color: var(--border-dark) !important;
+}
+
+/* Ensure news grid and cards are dark (more specific rules kept) */
+html.dark-mode .news-grid {
+    background-color: #1f2436 !important;
+}
+html.dark-mode .news-card,
+html.dark-mode .news-card .news-card-content,
+html.dark-mode .article-card,
+html.dark-mode .card {
+    background-color: #252c42 !important;
+    color: var(--text-dark) !important;
+    border: 1px solid var(--border-dark) !important;
+}
+
+/* Feather & SVG icons: use currentColor so they follow text color */
+html.dark-mode svg,
+html.dark-mode .feather,
+html.dark-mode i[data-feather],
+html.dark-mode [data-feather] {
+    color: var(--text-dark) !important;
+}
+html.dark-mode svg * {
+    stroke: currentColor !important;
+    fill: none !important;
+}
+
+/* Small utilities */
+html.dark-mode .search-icon i,
+html.dark-mode .mobile-search-icon i {
+    color: var(--text-dark) !important;
+}
+
+/* Header & Navigation */
+html.dark-mode header {
+    background-color: var(--header-dark);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+html.dark-mode .nav-menu a,
+html.dark-mode .mobile-nav-menu a {
+    color: #e4e4e7;
+}
+
+html.dark-mode .nav-menu a:hover,
+html.dark-mode .mobile-nav-menu a:hover {
+    color: #fbbf24;
+}
+
+/* Body Background */
+html.dark-mode body {
+    background-color: var(--bg-dark);
+    color: var(--text-dark);
+}
+
+/* Main Content */
+html.dark-mode main,
+html.dark-mode .container {
+    background-color: transparent;
+    color: var(--text-dark);
+}
+
+/* Cards & Boxes */
+html.dark-mode .article-card,
+html.dark-mode .news-item,
+html.dark-mode .category-item,
+html.dark-mode .grid-item,
+html.dark-mode .news-grid,
+html.dark-mode .featured-section,
+html.dark-mode .section-header,
+html.dark-mode .hero,
+html.dark-mode .headline,
+html.dark-mode .card,
+html.dark-mode .main-content {
+    background-color: var(--card-dark) !important;
+    border-color: var(--border-dark) !important;
+    color: var(--text-dark) !important;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5) !important;
+}
+
+html.dark-mode .article-card:hover,
+html.dark-mode .news-item:hover,
+html.dark-mode .grid-item:hover {
+    background-color: #2d3652 !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.7) !important;
+}
+
+/* Text Elements */
+html.dark-mode p,
+html.dark-mode li,
+html.dark-mode label,
+html.dark-mode span {
+    color: var(--text-dark);
+}
+
+html.dark-mode h1,
+html.dark-mode h2,
+html.dark-mode h3,
+html.dark-mode h4,
+html.dark-mode h5,
+html.dark-mode h6 {
+    color: var(--text-dark);
+}
+
+/* Links */
+html.dark-mode a {
+    color: #fbbf24;
+}
+
+html.dark-mode a:hover {
+    color: #fcd34d;
+}
+
+/* Forms & Inputs */
+html.dark-mode input[type="text"],
+html.dark-mode input[type="email"],
+html.dark-mode input[type="password"],
+html.dark-mode input[type="search"],
+html.dark-mode textarea,
+html.dark-mode select {
+    background-color: #23263a !important;
+    color: var(--text-dark) !important;
+    border-color: var(--border-dark) !important;
+}
+
+html.dark-mode input[type="text"]::placeholder,
+html.dark-mode input[type="email"]::placeholder,
+html.dark-mode input[type="password"]::placeholder,
+html.dark-mode input[type="search"]::placeholder,
+html.dark-mode textarea::placeholder {
+    color: #888 !important;
+}
+
+html.dark-mode input[type="text"]:focus,
+html.dark-mode input[type="email"]:focus,
+html.dark-mode input[type="password"]:focus,
+html.dark-mode input[type="search"]:focus,
+html-dark-mode textarea:focus,
+html-dark-mode select:focus {
+    background-color: #23263a !important;
+    border-color: #fbbf24 !important;
+    box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.2) !important;
+}
+
+/* Buttons */
+html.dark-mode button,
+html.dark-mode .btn {
+    background-color: var(--header-dark);
+    color: white;
+    border-color: var(--header-dark);
+}
+
+html.dark-mode button:hover,
+html.dark-mode .btn:hover {
+    background-color: #1a5a8c;
+}
+
+/* Search Bar */
+html.dark-mode .search-bar {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+html.dark-mode .search-bar input {
+    background-color: transparent;
+    color: var(--text-dark);
+}
+
+html.dark-mode .search-bar input::placeholder {
+    color: #999;
+}
+
+/* Mobile Navigation */
+html.dark-mode .mobile-nav {
+    background-color: var(--bg-dark-secondary);
+    border-right-color: var(--border-dark);
+}
+
+html.dark-mode .mobile-nav-heading {
+    color: #fbbf24;
+    border-top-color: var(--border-dark);
+}
+
+/* Theme Toggle Button */
+/* Theme Toggle Button - Responsive */
+.theme-toggle-btn {
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 50%;
+    right: 60px;
+    transform: translateY(-50%);
+    z-index: 100;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+@media (max-width: 900px) {
+    .theme-toggle-btn {
+        right: 60px;
+        top: 18px;
+        transform: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .theme-toggle-btn {
+        right: 60px;
+        top: 18px;
+        position: absolute;
+        z-index: 100;
+    }
+}
+
+@media (max-width: 480px) {
+    .theme-toggle-btn {
+        right: 54px;
+        top: 16px;
+        width: 38px;
+        height: 38px;
+    }
+}
+
+html.dark-mode .theme-toggle-btn {
+    background: rgba(30, 30, 46, 0.95);
+}
+
+.theme-toggle-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.theme-toggle-btn svg {
+    width: 22px;
+    height: 22px;
+    color: #0a2463;
+    transition: color 0.3s ease;
+}
+
+html.dark-mode .theme-toggle-btn svg {
+    color: #fbbf24;
+}
+
+/* Specific Element Overrides */
+html.dark-mode .featured-section {
+    background: linear-gradient(135deg, #16213e 0%, #1a1a2e 100%);
+}
+
+html.dark-mode .footer {
+    background-color: var(--header-dark);
+    border-top-color: var(--border-dark);
+}
+
+html.dark-mode .category-tag {
+    background-color: var(--header-dark);
+    color: #fbbf24;
+}
+
+html.dark-mode .article-meta {
+    color: var(--text-muted-dark);
+}
+
+/* Scrollbar Styling */
+html.dark-mode ::-webkit-scrollbar {
+    width: 8px;
+}
+
+html.dark-mode ::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+html.dark-mode ::-webkit-scrollbar-thumb {
+    background: rgba(251, 191, 36, 0.5);
+    border-radius: 4px;
+}
+
+html.dark-mode ::-webkit-scrollbar-thumb:hover {
+    background: rgba(251, 191, 36, 0.7);
+}
+
+/* Transitions */
+html.dark-mode,
+html.dark-mode * {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Admin Panel Dark Mode */
+html.dark-mode body.admin-body {
+    background-color: var(--bg-dark);
+}
+
+html.dark-mode .sidebar {
+    background-color: var(--header-dark);
+}
+
+html.dark-mode .main-content {
+    background-color: var(--bg-dark);
+}
+
+html.dark-mode .modal {
+    background-color: var(--bg-dark-secondary);
+    border-color: var(--border-dark);
+}
+
+html.dark-mode .form-control {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: var(--text-dark);
+    border-color: var(--border-dark);
+}
+
+html.dark-mode .form-control:focus {
+    border-color: #fbbf24;
+    box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.1);
+}
+
+/* Loading & Placeholders */
+html.dark-mode .skeleton,
+html.dark-mode .placeholder {
+    background-color: rgba(255, 255, 255, 0.08);
+    background-image: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.08),
+        rgba(255, 255, 255, 0.15),
+        rgba(255, 255, 255, 0.08)
+    );
+}
+
+/* Reduce transitions for users preferring reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    html.dark-mode,
+    html.dark-mode * {
+        transition: none !important;
+    }
+}

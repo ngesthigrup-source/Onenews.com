@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONEBE NEWS - Professional News Website</title>
+    
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    
+    <!-- Google Fonts - Roboto -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- WAJIB: Panggil CSS Global -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+   <header>
+        <div class="container">
+            <div class="header-top" style="display: flex; align-items: center; justify-content: space-between; gap: 12px;">
+                <a href="/index.html" class="logo">
+                    <div class="logo-container">
+                        <div class="logo-icon">NB</div>
+                        <div class="logo-text">
+                            <span class="logo-main">ONEBE</span>
+                            <span class="logo-sub">news</span>
+                        </div>
+                    </div>
+                </a>
+                <div class="header-center" style="flex:1; display:flex; align-items:center; gap:12px; position:relative;">
+                    <div class="search-bar" id="searchBar" style="max-width:350px; flex:1;">
+                        <input type="text" placeholder="Search news...">
+                        <div class="search-icon">
+                            <i data-feather="search"></i>
+                        </div>
+                    </div>
+                    <div class="hamburger-menu" style="position:absolute; right:0; top:50%; transform:translateY(-50%); margin-left:8px;">
+                        <i data-feather="menu"></i>
+                    </div>
+                </div>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                   <li><a href="/index.html">Home</a></li>
+                    <li><a href="/category/world.html">World</a></li>
+                    <li><a href="/category/economy.html">Economy</a></li>
+                    <li><a href="/category/technology.html">Technology</a></li>
+                    <li><a href="/category/sport.html">Sport</a></li>
+                    <li><a href="/category/entertaiment.html">Entertainment</a></li>
+                    <li><a href="/category/culture.html">Culture</a></li>
+                    <li><a href="/category/politics.html">Politics</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+  
+    
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav">
+        <div class="mobile-nav-header">
+            <a href="/index.html" class="logo">
+                <div class="logo-container">
+                    <div class="logo-icon">NB</div>
+                    <div class="logo-text">
+                        <span class="logo-main">ONEBE</span>
+                        <span class="logo-sub">news</span>
+                    </div>
+                </div>
+            </a>
+            <div class="close-menu">
+                <i data-feather="x"></i>
+            </div>
+        </div>
+        
+        <ul class="mobile-nav-menu">
+            <li><a href="/hamburger/about.html"><i data-feather="info" style="width: 20px; height: 20px; margin-right: 10px;"></i>About Us</a></li>
+            <li><a href="/hamburger/org.html"><i data-feather="git-branch" style="width: 20px; height: 20px; margin-right: 10px;"></i>Organizational Structure</a></li>
+            <li><a href="/hamburger/donate.html"><i data-feather="heart" style="width: 20px; height: 20px; margin-right: 10px;"></i>Donation</a></li>
+            <li><a href="/hamburger/submith.html"><i data-feather="send" style="width: 20px; height: 20px; margin-right: 10px;"></i>Submit News</a></li>
+            <li><a href="/hamburger/contacts.html"><i data-feather="mail" style="width: 20px; height: 20px; margin-right: 10px;"></i>Contact Us</a></li>
+            <li><a href="/hamburger/login.html"><i data-feather="log-in" style="width: 20px; height: 20px; margin-right: 10px;"></i>Login</a></li>
+            <li><a href="/hamburger/subscribe.html"><i data-feather="star" style="width: 20px; height: 20px; margin-right: 10px;"></i>Subscribe</a></li>
+            
+        </ul>
+
+        <div class="mobile-nav-heading">Categories</div>
+        <ul class="mobile-nav-menu">
+            <li><a href="/index.html">Home</a></li>
+                     <li><a href="/category/world.html">World</a></li>
+                    <li><a href="/category/economy.html">Economy</a></li>
+                    <li><a href="/category/technology.html">Technology</a></li>
+                    <li><a href="/category/sport.html">Sport</a></li>
+                    <li><a href="/category/entertaiment.html">Entertainment</a></li>
+                    <li><a href="/category/culture.html">Culture</a></li>
+                    <li><a href="/category/politics.html">Politics</a></li>
+        </ul>
+    </div>
+    
+    
+    <div class="overlay"></div>
+    
+    <!-- Hero Section (Full Width) -->
+    <section class="hero">
+        <div class="section-header">
+            <h2 class="section-title">Headline</h2>
+            <a href="#" class="section-link">View All <i data-feather="arrow-right"></i></a>
+        </div>
+        
+        <div class="hero-scroll-container">
+            <a href="/article/article.html" class="hero-item">
+                <img src="/image/5825627.jpg" alt="Featured news story">
+                <div class="hero-item-content">
+                    <span class="hero-category">Breaking News</span>
+                    <h1>Global Summit Discusses Climate Change Challenges with New Commitments</h1>
+                    <div class="hero-meta">
+                        <span class="author">By Sarah Johnson</span>
+                        <span class="date">June 15, 2023</span>
+                        <span class="read-time"><i data-feather="clock"></i> 5 min read</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="detail.html" class="hero-item">
+                <img src="/image/fallout-4-3840x2160-24489.jpg" alt="Featured news story">
+                <div class="hero-item-content">
+                    <span class="hero-category">Technology</span>
+                    <h1>Tech Giants Announce Partnership for AI Safety Standards</h1>
+                    <div class="hero-meta">
+                        <span class="author">By Alex Thompson</span>
+                        <span class="date">June 15, 2023</span>
+                        <span class="read-time"><i data-feather="clock"></i> 3 min read</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="detail.html" class="hero-item">
+                <img src="/image/Download AI generated Travelling to Thailand advertisment background with copy space for free.jpeg" alt="Featured news story">
+                <div class="hero-item-content">
+                    <span class="hero-category">Economy</span>
+                    <h1>Stock Market Reaches Record High Amid Economic Recovery</h1>
+                    <div class="hero-meta">
+                        <span class="author">By Robert Williams</span>
+                        <span class="date">June 14, 2023</span>
+                        <span class="read-time"><i data-feather="clock"></i> 4 min read</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </section>
+    
+    <main class="container">
+        <section class="content-section">
+            <div class="section-header">
+                <h2 class="section-title">Popular News</h2>
+                <a href="#" class="section-link">View All <i data-feather="arrow-right"></i></a>
+            </div>
+            <div class="news-grid">
+                <a href="detail.html" class="news-card-link">
+                    <article class="news-card">
+                        <div class="news-card-image">
+                            <img src="https://sfile.chatglm.cn/images-ppt/96c754b5a250.jpg" alt="News article">
+                        </div>
+                        <div class="news-card-content">
+                            <span class="news-card-category">Politics</span>
+                            <h3>New Legislation Aims to Protect Digital Privacy Rights</h3>
+                            <p>Lawmakers introduce a bipartisan bill to create a comprehensive data protection framework.</p>
+                            <div class="news-card-meta">
+                                <span class="news-card-author"><i data-feather="user"></i> Michael Chen</span>
+                                <span class="news-card-time"><i data-feather="clock"></i> 6 min read</span>
+                            </div>
+                        </div>
+                    </article>
+                </a>
+                
+                <a href="detail.html" class="news-card-link">
+                    <article class="news-card">
+                        <div class="news-card-image">
+                            <img src="https://sfile.chatglm.cn/images-ppt/f9b5b0b980b2.jpg" alt="News article">
+                        </div>
+                        <div class="news-card-content">
+                            <span class="news-card-category">Health</span>
+                            <h3>Cancer Research Breakthrough Shows Promising Results</h3>
+                            <p>Scientists develop a new treatment approach that targets specific cancer cells while minimizing side effects.</p>
+                            <div class="news-card-meta">
+                                <span class="news-card-author"><i data-feather="user"></i> Dr. Emily Rodriguez</span>
+                                <span class="news-card-time"><i data-feather="clock"></i> 8 min read</span>
+                            </div>
+                        </div>
+                    </article>
+                </a>
+                
+                <a href="detail.html" class="news-card-link">
+                    <article class="news-card">
+                        <div class="news-card-image">
+                            <img src="https://sfile.chatglm.cn/images-ppt/7f9b8217a5e8.png" alt="News article">
+                        </div>
+                        <div class="news-card-content">
+                            <span class="news-card-category">Technology</span>
+                            <h3>Revolutionary Battery Technology Promises 10x Longer Life</h3>
+                            <p>Researchers announce a breakthrough in energy storage that could transform electric vehicles and renewable energy.</p>
+                            <div class="news-card-meta">
+                                <span class="news-card-author"><i data-feather="user"></i> Alex Thompson</span>
+                                <span class="news-card-time"><i data-feather="clock"></i> 5 min read</span>
+                            </div>
+                        </div>
+                    </article>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ... Sisanya dari kode tetap sama ... -->
+    <section class="category-icons">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Categories</h2>
+            </div>
+            <div class="category-icons-container">
+                <div class="category-icon-item">
+                    <div class="category-icon">
+                        <i data-feather="trending-up"></i>
+                    </div>
+                    <span class="category-label">Market</span>
+                </div>
+                <div class="category-icon-item">
+                    <div class="category-icon">
+                        <i data-feather="credit-card"></i>
+                    </div>
+                    <span class="category-label">Banking</span>
+                </div>
+                <div class="category-icon-item">
+                    <div class="category-icon">
+                        <i data-feather="zap"></i>
+                    </div>
+                    <span class="category-label">Startup</span>
+                </div>
+                <div class="category-icon-item">
+                    <div class="category-icon">
+                        <i data-feather="globe"></i>
+                    </div>
+                    <span class="category-label">Global Trade</span>
+                </div>
+                <div class="category-icon-item">
+                    <div class="category-icon">
+                        <i data-feather="briefcase"></i>
+                    </div>
+                    <span class="category-label">Corporate</span>
+                </div>
+                <div class="category-icon-item">
+                    <div class="category-icon">
+                        <i data-feather="dollar-sign"></i>
+                    </div>
+                    <span class="category-label">Cryptocurrency</span>
+                </div>
+                <div class="category-icon-item">
+                    <div class="category-icon">
+                        <i data-feather="piggy-bank"></i>
+                    </div>
+                    <span class="category-label">Personal Finance</span>
+                </div>
+                <div class="category-icon-item">
+                    <div class="category-icon">
+                        <i data-feather="home"></i>
+                    </div>
+                    <span class="category-label">Property</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Donation Section -->
+    <section class="donation-section">
+        <div class="donation-content">
+            <h2 class="donation-title">Donate</h2>
+            <p class="donation-subtitle">Your contribution helps us continue to deliver important, high-quality, unbiased news. Together, we can keep public informed.</p>
+            
+            <div class="donation-tiers">
+                <!-- Tambahkan kelas 'donate-trigger' dan data-amount untuk interaksi -->
+                <div class="donation-tier donate-trigger" data-amount="10">
+                    <div class="donation-amount">$10</div>
+                    <div class="donation-benefit">Support one journalist</div>
+                    <div class="donation-benefit">for a day</div>
+                </div>
+                <div class="donation-tier donate-trigger" data-amount="25">
+                    <div class="donation-amount">$25</div>
+                    <div class="donation-benefit">Help fund</div>
+                    <div class="donation-benefit">investigative reporting</div>
+                </div>
+                <div class="donation-tier donate-trigger" data-amount="50">
+                    <div class="donation-amount">$50</div>
+                    <div class="donation-benefit">Support</div>
+                    <div class="donation-benefit">international coverage</div>
+                </div>
+            </div>
+            
+            <!-- Tambahkan kelas 'donate-trigger' ke tombol utama -->
+            <a href="#" class="donation-cta donate-trigger">Donate Now</a>
+            
+            <div class="donation-impact">
+                <div class="impact-stat">
+                    <div class="impact-number">50+</div>
+                    <div class="impact-label">Countries Covered</div>
+                </div>
+                <div class="impact-stat">
+                    <div class="impact-number">100+</div>
+                    <div class="impact-label">Journalists Supported</div>
+                </div>
+                <div class="impact-stat">
+                    <div class="impact-number">1M+</div>
+                    <div class="impact-label">Readers Reached</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Currency Section -->
+    <section class="currency-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Currency Movements</h2>
+                <a href="#" class="section-link">View All <i data-feather="arrow-right"></i></a>
+            </div>
+            <div class="currency-container">
+                <div class="currency-item">
+                    <div class="currency-info">
+                        <span class="currency-name">USD/EUR</span>
+                        <span class="currency-value">0.92</span>
+                        <span class="currency-change up">
+                            <i data-feather="trending-up"></i> +1.25%
+                        </span>
+                    </div>
+                    <svg class="currency-sparkline" viewBox="0 0 60 30">
+                        <polyline points="0,25 10,22 20,20 30,15 40,18 50,10 60,5" stroke="#28a745" stroke-width="2" fill="none" />
+                    </svg>
+                </div>
+                <div class="currency-item">
+                    <div class="currency-info">
+                        <span class="currency-name">EUR/GBP</span>
+                        <span class="currency-value">0.86</span>
+                        <span class="currency-change down">
+                            <i data-feather="trending-down"></i> -0.55%
+                        </span>
+                    </div>
+                    <svg class="currency-sparkline" viewBox="0 0 60 30">
+                        <polyline points="0,5 10,10 20,8 30,15 40,18 50,22 60,25" stroke="#dc3545" stroke-width="2" fill="none" />
+                    </svg>
+                </div>
+                <div class="currency-item">
+                    <div class="currency-info">
+                        <span class="currency-name">GBP/JPY</span>
+                        <span class="currency-value">185.15</span>
+                        <span class="currency-change up">
+                            <i data-feather="trending-up"></i> +0.75%
+                        </span>
+                    </div>
+                    <svg class="currency-sparkline" viewBox="0 0 60 30">
+                        <polyline points="0,28 10,25 20,22 30,20 40,15 50,12 60,8" stroke="#28a745" stroke-width="2" fill="none" />
+                    </svg>
+                </div>
+                <div class="currency-item">
+                    <div class="currency-info">
+                        <span class="currency-name">USD/JPY</span>
+                        <span class="currency-value">155.50</span>
+                        <span class="currency-change down">
+                            <i data-feather="trending-down"></i> -1.10%
+                        </span>
+                    </div>
+                    <svg class="currency-sparkline" viewBox="0 0 60 30">
+                        <polyline points="0,10 10,12 20,15 30,18 40,20 50,25 60,28" stroke="#dc3545" stroke-width="2" fill="none" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+   <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About ONEBE NEWS</h3>
+                    <p>Delivering reliable and timely news coverage from around the world since 2010. Our commitment to journalistic excellence ensures you stay informed on the stories that matter.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/onebenews" class="facebook-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                            <i data-feather="facebook"></i>
+                        </a>
+                        <a href="https://twitter.com/onebenews" class="twitter-link" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="https://www.instagram.com/onebe.com23?igsh=Y2Jmajg4dzdnZnY=" class="instagram-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="https://youtube.com/onebenews" class="youtube-link" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                            <i data-feather="youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="advertise.html">Advertise</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="world.html">World</a></li>
+                        <li><a href="economy.html">Business</a></li>
+                        <li><a href="technology.html">Technology</a></li>
+                        <li><a href="sports.html">Sports</a></li>
+                        <li><a href="entertainment.html">Entertainment</a></li>
+                        <li><a href="science.html">Science</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Subscribe to Our Newsletter</h3>
+                    <p>Get the latest news delivered directly to your inbox</p>
+                    <form style="margin-top: 15px;">
+                        <input type="email" placeholder="Your email address" style="padding: 10px; width: 100%; border: none; margin-bottom: 10px;">
+                        <button type="submit" style="background-color: #ffffff; color: #0a2463; border: none; padding: 10px 15px; cursor: pointer; font-weight: 500;">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 ONEBE NEWS. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL DONASI -->
+    <div id="donation-modal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Choose Your Donation Method</h2>
+                <button class="close-modal"><i data-feather="x"></i></button>
+            </div>
+            <div class="modal-body">
+                <input type="number" id="donation-amount-input" class="donation-amount-input" placeholder="Enter amount in USD (e.g., 50)">
+                
+                <div class="payment-methods">
+                    <div class="payment-method" data-method="card">
+                        <img src="https://img.icons8.com/color/96/000000/visa.png" alt="Visa">
+                        <span>Card</span>
+                    </div>
+                    <div class="payment-method" data-method="paypal">
+                        <img src="https://img.icons8.com/color/96/000000/paypal.png" alt="PayPal">
+                        <span>PayPal</span>
+                    </div>
+                    <div class="payment-method" data-method="gpay">
+                        <img src="https://img.icons8.com/color/96/000000/google-pay.png" alt="Google Pay">
+                        <span>G Pay</span>
+                    </div>
+                    <div class="payment-method" data-method="apay">
+                        <img src="https://img.icons8.com/ios-glyphs/90/000000/apple-pay.png" alt="Apple Pay">
+                        <span>Apple Pay</span>
+                    </div>
+                    <div class="payment-method" data-method="bitcoin">
+                        <img src="https://img.icons8.com/color/96/000000/bitcoin--v1.png" alt="Bitcoin">
+                        <span>Bitcoin</span>
+                    </div>
+                    <div class="payment-method" data-method="bank">
+                        <img src="https://img.icons8.com/fluency/96/000000/bank.png" alt="Bank Transfer">
+                        <span>Bank Transfer</span>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-cancel">Cancel</button>
+                <button class="btn-confirm">Confirm Donation</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- WAJIB: Panggil JS Global (diletakkan di akhir body) -->
+    <script src="./js/script.js"></script>
+</body>
+</html>

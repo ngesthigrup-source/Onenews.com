@@ -1,0 +1,153 @@
+/* --- GAYA KHUSUS HALAMAN ABOUT --- */
+/* PERINGATAN: Jangan menambahkan style untuk header atau footer di file ini! */
+/* File ini khusus untuk konten di dalam <main> pada halaman about */
+
+.about-page {
+    padding: 60px 0;
+}
+
+/* Section Intro */
+.about-intro {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.about-intro h1 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0a2463;
+    margin-bottom: 20px;
+    font-family: 'Roboto Slab', serif;
+}
+
+.about-intro p {
+    font-size: 18px;
+    color: #555;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+/* Grid Konten Informatif */
+.about-content-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+.info-card {
+    background-color: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 10px;
+    padding: 40px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+}
+
+.info-card i {
+    font-size: 48px;
+    color: #0a2463;
+    margin-bottom: 20px;
+}
+
+.info-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0a2463;
+    margin-bottom: 15px;
+    font-family: 'Roboto Slab', serif;
+}
+
+.info-card p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.8;
+}
+
+/* Section CTA */
+.cta-section {
+    background-color: #f0f4f8;
+    border-radius: 10px;
+    padding: 50px 40px;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.cta-section h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0a2463;
+    margin-bottom: 15px;
+    font-family: 'Roboto Slab', serif;
+}
+
+.cta-section p {
+    font-size: 18px;
+    color: #555;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn-cta {
+    display: inline-block;
+    background-color: #0a2463;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    font-size: 16px;
+}
+
+.btn-cta:hover {
+    background-color: #071846;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .about-intro h1 {
+        font-size: 32px;
+    }
+    
+    .about-intro p {
+        font-size: 16px;
+    }
+    
+    .about-content-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .info-card {
+        padding: 30px;
+    }
+    
+    .info-card h3 {
+        font-size: 20px;
+    }
+    
+    .info-card p {
+        font-size: 15px;
+    }
+    
+    .cta-section {
+        padding: 40px 20px;
+    }
+    
+    .cta-section h2 {
+        font-size: 24px;
+    }
+    
+    .cta-section p {
+        font-size: 16px;
+    }
+}

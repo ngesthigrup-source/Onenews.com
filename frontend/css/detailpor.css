@@ -1,0 +1,368 @@
+/* ==========================================================================
+   Gaya Khusus Halaman Profil Jurnalis
+   ========================================================================== */
+.profile-page {
+    padding: 80px 0;
+    background: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.profile-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Tombol close untuk kembali */
+#close-profile-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.1);
+    border: none;
+    color: #555;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 10;
+}
+
+#close-profile-btn:hover {
+    background-color: rgba(0, 0, 0, 0.2);
+    transform: scale(1.1);
+}
+
+/* Judul "Portfolio" */
+.page-header-title {
+    margin-bottom: 40px;
+}
+
+.page-header-title h1 {
+    font-family: 'Roboto Slab', serif;
+    font-size: 52px;
+    font-weight: 700;
+    color: #0a2463;
+    margin: 0;
+}
+
+/* Bagian Utama: Foto dan Teks */
+.profile-main {
+    display: flex;
+    align-items: flex-start;
+    gap: 50px;
+    margin-bottom: 60px;
+}
+
+.profile-photo {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.profile-photo img {
+    width: 300px;
+    height: 533px; /* Aspek rasio 9:16 */
+    object-fit: cover;
+    border-radius: 0;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.profile-text {
+    flex-grow: 1;
+    max-width: 700px;
+}
+
+.profile-text h1 {
+    font-family: 'Roboto Slab', serif;
+    font-size: 36px;
+    font-weight: 700;
+    color: #0a2463;
+    margin-bottom: 10px;
+}
+
+.profile-text .role {
+    font-size: 20px;
+    font-weight: 600;
+    color: #0a2463;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+}
+
+.profile-text .role i {
+    margin-right: 10px;
+    color: #0a2463;
+}
+
+.profile-text p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #495057;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+/* Ikon media sosial di bawah bio */
+.social-links-below {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.social-links-below a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    transition: all 0.3s;
+    text-decoration: none;
+}
+
+.social-links-below .facebook-link { background-color: #1877f2; color: white; }
+.social-links-below .twitter-link { background-color: #1da1f2; color: white; }
+.social-links-below .instagram-link { background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045); color: white; }
+.social-links-below .linkedin-link { background-color: #0077b5; color: white; }
+.social-links-below .email-link { background-color: #ea4335; color: white; }
+
+.social-links-below a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Gaya Umum untuk Setiap Bagian */
+.section-title {
+    font-family: 'Roboto Slab', serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #0a2463;
+    margin-bottom: 30px;
+    text-align: center;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background-color: #0a2463;
+    border-radius: 2px;
+}
+
+/* Bagian Penghargaan */
+.awards-section {
+    margin-bottom: 60px;
+}
+
+.awards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.award-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    border: 1px solid #e9ecef;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.award-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.award-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 4px solid #e9ecef;
+}
+
+.award-card h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0a2463;
+    margin-bottom: 10px;
+}
+
+.view-detail-btn {
+    background-color: #0a2463;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.view-detail-btn:hover {
+    background-color: #071846;
+}
+
+/* Bagian Skills */
+.skills-section {
+    margin-bottom: 60px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+.skill-item {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    border: 1px solid #e9ecef;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skill-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.skill-item i {
+    font-size: 40px;
+    color: #0a2463;
+    margin-bottom: 15px;
+}
+
+.skill-item h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #0a2463;
+}
+
+/* Gaya untuk Galeri Proyek */
+.project-gallery-section {
+    margin-bottom: 60px;
+}
+
+.project-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.gallery-item {
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.07);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.gallery-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Bagian Artikel Pilihan */
+.portfolio-section {
+    margin-bottom: 60px;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.portfolio-item {
+    background-color: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    border: 1px solid #e9ecef;
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.portfolio-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.portfolio-content {
+    padding: 20px;
+}
+
+.portfolio-content h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0a2463;
+    margin-bottom: 10px;
+}
+
+.portfolio-content p {
+    font-size: 14px;
+    color: #6c757d;
+    text-align: left;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .profile-main {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+    
+    .profile-photo img {
+        width: 250px;
+        height: 444px;
+    }
+
+    .profile-text {
+        text-align: center;
+        max-width: 100%;
+    }
+    .profile-text p {
+        text-align: center;
+    }
+    
+    .page-header-title h1 {
+        font-size: 32px;
+        text-align: center;
+    }
+}

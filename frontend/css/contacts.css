@@ -1,0 +1,408 @@
+/* --- GAYA KHUSUS HALAMAN KONTAK --- */
+/* PERINGATAN: Jangan menambahkan style untuk header atau footer di file ini! */
+/* File ini khusus untuk konten di dalam <main> pada halaman kontak */
+
+.contact-page {
+    padding: 80px 0;
+    min-height: calc(100vh - 200px);
+    background-color: #f8f9fa;
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-page::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><rect width="100" height="100" fill="none"/><path d="M0,0 L100,100 M100,0 L0,100" stroke="rgba(10,36,99,0.03)" stroke-width="1"/></svg>');
+    z-index: 0;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 60px;
+    position: relative;
+    z-index: 1;
+}
+
+.page-title {
+    font-family: 'Roboto Slab', serif;
+    font-size: 42px;
+    font-weight: 700;
+    color: #0a2463;
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+}
+
+.page-title::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background-color: #0a2463;
+    border-radius: 2px;
+}
+
+.page-subtitle {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #555;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+/* Contact Form Styles */
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    position: relative;
+    z-index: 2;
+}
+
+.contact-section {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 0;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+    margin-bottom: 40px;
+}
+
+.contact-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.section-header {
+    background-color: #0a2463;
+    color: #ffffff;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+}
+
+/* 
+ * PERBAIKAN UTAMA:
+ * - Selector .section-title i TIDAK cocok dengan struktur HTML Anda.
+ * - Kami memisahkan gaya untuk .section-title dan .section-header i.
+ * - Warna putih (#ffffff) ditambahkan secara eksplisit untuk memastikan tidak ditimpa.
+ */
+.section-title {
+    font-family: 'Roboto Slab', serif;
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0;
+    color: #ffffff; /* <<< PERBAIKAN: Judul dipastikan putih */
+}
+
+/* PERBAIKAN: Selector ini sekarang benar menargetkan ikon di dalam .section-header */
+.section-header i {
+    color: #ffffff; /* <<< PERBAIKAN: Ikon dipastikan putih */
+    margin-right: 10px;
+    font-size: 28px;
+}
+
+.section-content {
+    padding: 30px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #333;
+    font-size: 15px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: 'Roboto', sans-serif;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #0a2463;
+    box-shadow: 0 0 0 3px rgba(10, 36, 99, 0.2);
+}
+
+.form-control.error {
+    border-color: #D92818;
+}
+
+.error-message {
+    color: #D92818;
+    font-size: 14px;
+    margin-top: 5px;
+    display: none;
+}
+
+.submit-btn {
+    display: inline-block;
+    background-color: #0a2463;
+    color: #ffffff;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size:16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #071846;
+}
+
+.submit-btn:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+/* Contact Info Styles */
+.contact-info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.contact-info-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.info-icon {
+    width: 50px;
+    height: 50px;
+    background-color: rgba(10, 36, 99, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+    flex-shrink: 0;
+}
+
+.info-icon i {
+    font-size: 24px;
+    color: #0a2463;
+}
+
+.info-content {
+    flex-grow: 1;
+}
+
+.info-content h4 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0a2463;
+    margin-bottom: 5px;
+}
+
+.info-content p {
+    margin: 0;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Social Media Links */
+.social-media {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+    justify-content: center;
+}
+
+.social-media a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: #ffffff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-media .facebook-link {
+    background-color: #1877f2;
+}
+
+.social-media .twitter-link {
+    background-color: #1da1f2;
+}
+
+.social-media .instagram-link {
+    background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+}
+
+.social-media .linkedin-link {
+    background-color: #0077b5;
+}
+
+.social-media .youtube-link {
+    background-color: #FF0000;
+}
+
+.social-media a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.social-media i {
+    font-size: 20px;
+}
+
+/* Newsletter Section */
+.newsletter-box {
+    background-color: rgba(10, 36, 99, 0.05);
+    border-radius: 15px;
+    padding: 30px;
+    margin-top: 15px;
+}
+
+.newsletter-box h4 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0a2463;
+    margin-bottom: 10px;
+}
+
+.newsletter-box p {
+    margin: 0 0 20px 0;
+    color: #555;
+    line-height: 1.6;
+}
+
+.newsletter-form {
+    display: flex;
+    gap: 15px;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 12px 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: 'Roboto', sans-serif;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.newsletter-form input:focus {
+    outline: none;
+    border-color: #0a2463;
+    box-shadow: 0 0 0 3px rgba(10, 36, 99, 0.2);
+}
+
+.newsletter-btn {
+    background-color: #0a2463;
+    color: #ffffff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.newsletter-btn:hover {
+    background-color: #071846;
+}
+
+/* FAQ Links */
+.faq-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.faq-link {
+    display: inline-flex;
+    align-items: center;
+    color: #0a2463;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.faq-link:hover {
+    color: #071846;
+}
+
+.faq-link i {
+    margin-right: 10px;
+    font-size: 18px;
+    transition: transform 0.3s;
+}
+
+.faq-link:hover i {
+    transform: translateX(5px);
+}
+
+/* Success Message */
+.success-message {
+    display: none;
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .newsletter-form {
+        flex-direction: column;
+    }
+    
+    .page-title {
+        font-size: 32px;
+    }
+    
+    .page-subtitle {
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - ONEBE NEWS</title>
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="/css/admin.css">
+    <script src="/js/api-client.js"></script>
+</head>
+<body class="admin-body">
+    <script>
+        // Check authentication before loading page
+        (function() {
+            const token = localStorage.getItem('adminToken');
+            if (!token) {
+                window.location.href = '/login.html';
+                return;
+            }
+            // Optionally verify token with server on page load
+            fetch('/api/admin/verify', {
+                headers: { 'Authorization': `Bearer ${token}` }
+            }).catch(err => {
+                localStorage.removeItem('adminToken');
+                window.location.href = '/login.html';
+            });
+        })();
+    </script>
+
+    <!-- Dark Mode Toggle Button --><div class="admin-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <a href="/" class="admin-logo">
+                    <div class="logo-container">
+                        <div class="logo-icon">NB</div>
+                        <div class="logo-text">
+                            <span class="logo-main">ONEBE</span>
+                            <span class="logo-sub">admin</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="#" data-section="dashboard" class="active">Dashboard</a></li>
+                    <li><a href="#" data-section="articles">Manage Articles</a></li>
+                    <li><a href="#" data-section="categories">Manage Categories</a></li>
+                    <li><a href="#" data-section="create">Create Article</a></li>
+                    <li class="divider"></li>
+                    <li><a href="#" id="logoutBtn" class="logout-link">🚪 Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="admin-main">
+            <!-- Dashboard Section -->
+            <section id="dashboard" class="section active">
+                <h1>Dashboard</h1>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>Total Articles</h3>
+                        <p id="total-articles" class="stat-number">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Total Categories</h3>
+                        <p id="total-categories" class="stat-number">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Featured Articles</h3>
+                        <p id="featured-articles" class="stat-number">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>API Status</h3>
+                        <p id="api-status" class="stat-number">Checking...</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Articles Management Section -->
+            <section id="articles" class="section">
+                <h1>Manage Articles</h1>
+                <div class="section-controls">
+                    <input type="text" id="search-articles" placeholder="Search articles...">
+                    <button onclick="createNewArticle()" class="btn btn-primary">New Article</button>
+                </div>
+                <table id="articles-table" class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Title</th>
+                            <th>Category</th>
+                            <th>Author</th>
+                            <th>Views</th>
+                            <th>Date</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="articles-tbody">
+                        <tr><td colspan="6">Loading...</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Categories Management Section -->
+            <section id="categories" class="section">
+                <h1>Manage Categories</h1>
+                <div class="category-grid" id="categories-grid">
+                    <!-- Categories akan di-load di sini -->
+                </div>
+            </section>
+
+            <!-- Create Article Section -->
+            <section id="create" class="section">
+                <h1>Create New Article</h1>
+                <form id="article-form" class="form-article" onsubmit="handleArticleSubmit(event)">
+                    <div class="form-group">
+                        <label for="title">Article Title *</label>
+                        <input type="text" id="title" name="title" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subtitle">Subtitle</label>
+                        <input type="text" id="subtitle" name="subtitle">
+                    </div>
+
+                    <div class="form-row">
+                    <div class="form-group">
+                        <label for="category">Category *</label>
+                        <select id="category" name="category" required>
+                            <option value="">Select Category</option>
+                            <option value="World">World</option>
+                            <option value="Economy">Economy</option>
+                            <option value="Technology">Technology</option>
+                            <option value="Sport">Sport</option>
+                            <option value="Entertainment">Entertainment</option>
+                            <option value="Culture">Culture</option>
+                            <option value="Politics">Politics</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="author">Author</label>
+                        <input type="text" id="author" name="author">
+                    </div>
+                </div>                    <div class="form-group">
+                        <label for="image_url">Image URL</label>
+                        <input type="url" id="image_url" name="image_url">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="content">Content *</label>
+                        <textarea id="content" name="content" rows="10" required></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Publish Article</button>
+                        <button type="reset" class="btn btn-secondary">Clear Form</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+    </div>
+
+    <!-- Edit Modal -->
+    <div id="edit-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Edit Article</h2>
+            <form id="edit-form" class="form-article">
+                <input type="hidden" id="edit-id" name="id">
+                
+                <div class="form-group">
+                    <label for="edit-title">Article Title</label>
+                    <input type="text" id="edit-title" name="title" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="edit-subtitle">Subtitle</label>
+                    <input type="text" id="edit-subtitle" name="subtitle">
+                </div>
+
+                <div class="form-group">
+                    <label for="edit-category">Category</label>
+                    <select id="edit-category" name="category">
+                        <option value="">Select Category</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="edit-author">Author</label>
+                    <input type="text" id="edit-author" name="author">
+                </div>
+
+                <div class="form-group">
+                    <label for="edit-content">Content</label>
+                    <textarea id="edit-content" name="content" rows="10" required></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                    <button type="button" onclick="closeEditModal()" class="btn btn-secondary">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="/js/admin.js"></script>
+</body>
+</html>

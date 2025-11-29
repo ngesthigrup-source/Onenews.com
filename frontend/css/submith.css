@@ -1,0 +1,351 @@
+/* --- GAYA KHUSUS HALAMAN KIRIM BERITA --- */
+
+/* Gaya untuk kontainer utama halaman */
+.submit-news-page {
+    padding: 60px 0;
+    background-color: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 60px;
+    position: relative;
+    z-index: 1;
+}
+
+.page-title {
+    font-family: 'Roboto Slab', serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: #0a2463;
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+}
+
+.page-title::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background-color: #0a2463;
+    border-radius: 2px;
+}
+
+.page-subtitle {
+    font-size: 18px;
+    color: #6c757d;
+    max-width: 600px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+/* Layout untuk desktop dan mobile */
+.submit-news-wrapper {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    position: relative;
+    z-index: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+@media (min-width: 992px) {
+    .submit-news-wrapper {
+        grid-template-columns: 1fr 2fr;
+        gap: 30px;
+    }
+}
+
+.submit-news-section {
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.submit-news-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+/* --- HEADER BIRU --- */
+.section-header {
+    background-color: #0a2463;
+    color: white;
+    padding: 20px 30px;
+    position: relative;
+}
+
+.section-title {
+    font-family: 'Roboto Slab', serif;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.section-title i {
+    margin-right: 15px;
+    color: white;
+}
+
+.section-content {
+    padding: 35px;
+}
+
+/* Gaya untuk bagian panduan */
+.guidelines-group {
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #f0f0f0;
+}
+.guidelines-group:last-of-type {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.guidelines-group h4 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0a2463;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+}
+.guidelines-group h4 i {
+    margin-right: 10px;
+    width: 20px;
+    height: 20px;
+}
+
+.guidelines-group ul {
+    list-style: none;
+    padding-left: 30px;
+    margin: 0;
+}
+
+.guidelines-group ul li {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 8px;
+    position: relative;
+}
+.guidelines-group ul li::before {
+    content: '•';
+    position: absolute;
+    left: -15px;
+    color: #0a2463;
+    font-weight: bold;
+}
+
+/* Gaya untuk kotak tips */
+.tips-box {
+    background-color: #eef2ff;
+    border-left: 4px solid #4f46e5;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 0 8px 8px 0;
+}
+
+.tips-box h4 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #4f46e5;
+    margin-top: 0;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+.tips-box h4 i {
+    margin-right: 10px;
+}
+
+.tips-box p {
+    margin: 0;
+    color: #6c757d;
+    font-size: 14px;
+}
+
+/* Gaya untuk info kontak */
+.contact-info {
+    margin-top: 25px;
+}
+.contact-info h3 {
+    font-size: 18px;
+    color: #0a2463;
+    margin-bottom: 15px;
+}
+.contact-info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    padding: 12px 15px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+}
+.contact-info-item i {
+    color: #0a2463;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+.contact-info-item p {
+    margin: 0;
+    color: #495057;
+    font-size: 15px;
+}
+
+/* Gaya untuk formulir */
+.submit-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: #333;
+    font-size: 16px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #0a2463;
+    box-shadow: 0 0 0 3px rgba(10, 36, 99, 0.1);
+}
+
+textarea.form-control {
+    resize: vertical;
+    min-height: 150px;
+}
+
+/* Gaya untuk unggah file */
+.file-upload {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+    width: 100%;
+}
+
+.file-upload input[type=file] {
+    position: absolute;
+    left: -9999px;
+}
+
+.file-upload-label {
+    display: block;
+    padding: 12px 15px;
+    border: 1px dashed #ced4da;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.file-upload-label:hover {
+    border-color: #0a2463;
+    background-color: rgba(10, 36, 99, 0.05);
+}
+
+.file-upload-label i {
+    font-size: 24px;
+    color: #6c757d;
+    margin-bottom: 5px;
+    display: block;
+}
+
+/* Gaya untuk tombol kirim */
+.submit-btn {
+    padding: 15px 30px;
+    background-color: #0a2463;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    margin-top: 10px;
+    align-self: flex-start;
+}
+
+.submit-btn:hover {
+    background-color: #071846;
+    transform: translateY(-2px);
+}
+
+/* --- GAYA RESPONSIF --- */
+@media (max-width: 991px) {
+    .container {
+        padding: 0 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-title {
+        font-size: 32px;
+    }
+
+    .section-header {
+        padding: 15px 20px;
+    }
+
+    .section-content {
+        padding: 20px;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    footer {
+        padding: 3rem 0 1.5rem;
+    }
+}
+
+/* 
+ * PERBAIKAN: Blok media query untuk desktop yang konflik telah DIHAPUS.
+ * Logika responsif untuk header dan navigasi sekarang sepenuhnya 
+ * ditangani oleh file CSS global (style.css) agar konsisten di seluruh halaman.
+ */
